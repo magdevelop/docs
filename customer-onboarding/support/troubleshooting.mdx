@@ -1,0 +1,626 @@
+---
+title: "Troubleshooting"
+description: "Solutions to common Cuvris platform issues"
+---
+
+## Troubleshooting Guide
+
+Find quick solutions to common issues you may encounter while using Cuvris. If you don't find what you need here, check our [FAQ](/customer-onboarding/support/faq) or [contact support](/customer-onboarding/support/contact-support).
+
+## Login & Access Issues
+
+### Cannot Log In
+
+<AccordionGroup>
+  <Accordion title="Forgot Password">
+    **Solution:**
+    
+    1. Go to the Cuvris login page
+    2. Click "Forgot Password?"
+    3. Enter your email address
+    4. Check your email for password reset link
+    5. Click the link (valid for 1 hour)
+    6. Create new password meeting requirements
+    7. Log in with new password
+    
+    <Info>
+      If you don't receive the email within 5 minutes, check your spam folder
+    </Info>
+  </Accordion>
+  
+  <Accordion title="Two-Factor Authentication Issues">
+    **Problem:** Can't access 2FA code
+    
+    **Solutions:**
+    
+    **Authenticator App:**
+    - Ensure your device time is synced correctly
+    - Try generating a new code (they refresh every 30 seconds)
+    - Use backup codes if you saved them
+    
+    **SMS Code:**
+    - Verify phone number is correct
+    - Check for cellular signal
+    - Request new code (wait 60 seconds between requests)
+    
+    **Lost Access Completely:**
+    - Click "Having trouble with 2FA?"
+    - Contact your organization's IT administrator
+    - Provide identity verification
+    - Admin can reset 2FA for your account
+  </Accordion>
+  
+  <Accordion title="Account Locked">
+    **Problem:** "Account locked" message
+    
+    **Cause:** Too many failed login attempts (security feature)
+    
+    **Solution:**
+    - Wait 30 minutes for automatic unlock
+    - OR contact your IT administrator for immediate unlock
+    - OR use "Forgot Password" to reset and unlock
+    
+    <Warning>
+      Do not continue attempting to log in - this extends the lockout period
+    </Warning>
+  </Accordion>
+  
+  <Accordion title="Expired Session">
+    **Problem:** Logged out unexpectedly
+    
+    **Cause:** Session timeout after period of inactivity (security feature)
+    
+    **Solution:**
+    - Log back in
+    - Your unsaved work should be auto-recovered
+    - Adjust session timeout in Settings (Admin only)
+    
+    <Tip>
+      Save your work frequently to prevent data loss
+    </Tip>
+  </Accordion>
+</AccordionGroup>
+
+## Performance Issues
+
+### Slow Loading or Performance
+
+<Tabs>
+  <Tab title="Browser Issues">
+    **Try These Steps:**
+    
+    1. **Clear Browser Cache:**
+       - Chrome: Settings → Privacy → Clear browsing data
+       - Firefox: Options → Privacy → Clear Data
+       - Safari: Preferences → Privacy → Manage Website Data
+       - Select "Cached images and files"
+       - Clear data
+       - Refresh Cuvris
+    
+    2. **Disable Browser Extensions:**
+       - Ad blockers can interfere
+       - Privacy extensions may block features
+       - Temporarily disable and test
+    
+    3. **Update Browser:**
+       - Use latest version of Chrome, Firefox, Safari, or Edge
+       - Older browsers may have compatibility issues
+    
+    4. **Try Incognito/Private Mode:**
+       - Rules out extension conflicts
+       - Tests with clean cache
+       - If it works, issue is with your browser profile
+  </Tab>
+  
+  <Tab title="Network Issues">
+    **Check Your Connection:**
+    
+    1. **Test Internet Speed:**
+       - Visit speedtest.net
+       - Minimum recommended: 5 Mbps download, 1 Mbps upload
+       - Contact IT if speeds are low
+    
+    2. **Network Congestion:**
+       - Many users on same network can slow things down
+       - Try during off-peak hours
+       - Contact IT about bandwidth allocation
+    
+    3. **VPN Issues:**
+       - VPN can slow connection
+       - Try disconnecting VPN temporarily
+       - If required, contact IT for optimized VPN settings
+    
+    4. **Wi-Fi vs. Ethernet:**
+       - Wired connection is faster and more stable
+       - Move closer to Wi-Fi router if using wireless
+  </Tab>
+  
+  <Tab title="Large Data Loads">
+    **Managing Large Datasets:**
+    
+    - Filter patient lists to reduce records shown
+    - Adjust date ranges on reports
+    - Use pagination instead of loading all results
+    - Export large reports rather than viewing in browser
+    - Close unused tabs/windows
+    - Restart browser periodically to clear memory
+  </Tab>
+</Tabs>
+
+### Pages Not Loading
+
+<Card title="Refresh & Retry" icon="rotate">
+  **Basic Troubleshooting:**
+  
+  1. **Hard Refresh:**
+     - Windows: Ctrl + Shift + R
+     - Mac: Cmd + Shift + R
+     - Clears cached version of page
+  
+  2. **Check System Status:**
+     - Visit status.cuvris.ai (if available)
+     - Check if there's scheduled maintenance
+     - System-wide issues reported here
+  
+  3. **Try Different Browser:**
+     - Switch to alternate browser
+     - Helps identify if issue is browser-specific
+  
+  4. **Check JavaScript:**
+     - Cuvris requires JavaScript enabled
+     - Verify it's not disabled in browser settings
+  
+  5. **Firewall/Security Software:**
+     - Corporate firewall may block certain features
+     - Contact IT to whitelist cuvris.ai domain
+</Card>
+
+## Feature-Specific Issues
+
+### Cannot Send Messages
+
+<AccordionGroup>
+  <Accordion title="Message Won't Send">
+    **Troubleshooting Steps:**
+    
+    1. Check internet connection
+    2. Verify recipient is active user
+    3. Ensure message isn't too large (attachments < 25MB)
+    4. Try removing attachments and send text only
+    5. Check if you have permission to message that user
+    6. Try sending from patient chart instead of inbox
+    7. Clear browser cache and try again
+    
+    <Info>
+      Messages are saved as drafts automatically - you won't lose your work
+    </Info>
+  </Accordion>
+  
+  <Accordion title="Cannot Attach Files">
+    **File Upload Issues:**
+    
+    **Check File Size:**
+    - Maximum 25MB per file
+    - Compress large files or split into multiple
+    
+    **Check File Type:**
+    - Supported: PDF, DOC, DOCX, JPG, PNG, XLS, XLSX
+    - Unsupported: EXE, ZIP (security restriction)
+    
+    **Browser Permissions:**
+    - Allow file access in browser settings
+    - Try different browser
+  </Accordion>
+</AccordionGroup>
+
+### Patient Record Issues
+
+<Tabs>
+  <Tab title="Cannot Find Patient">
+    **Search Troubleshooting:**
+    
+    **Verify Search Terms:**
+    - Check spelling of name
+    - Try last name only
+    - Use different format (Smith, John vs. John Smith)
+    - Search by MRN or DOB instead
+    
+    **Expand Search:**
+    - Remove filters that may be excluding patient
+    - Search "All Patients" not just "My Patients"
+    - Include inactive patients in search
+    
+    **Permissions:**
+    - Verify you have access to that department's patients
+    - Patient may be restricted due to VIP status
+    - Contact admin if you need access
+  </Tab>
+  
+  <Tab title="Cannot Edit Patient Info">
+    **Permission Issues:**
+    
+    - Check your role permissions
+    - Demographics may be locked by administrative staff
+    - Clinical data requires provider role
+    - Contact supervisor if you need edit access
+    
+    **Record Locked:**
+    - Another user may be editing
+    - Wait for them to finish or close record
+    - Record may be locked for audit/legal reasons
+  </Tab>
+  
+  <Tab title="Missing Patient Data">
+    **Data Not Displaying:**
+    
+    1. Refresh the patient chart
+    2. Check date filters (may be excluding recent data)
+    3. Verify data was saved properly
+    4. Check if viewing correct patient (similar names)
+    5. Data may not have synchronized yet (give it a few minutes)
+    6. Contact support if data was definitely entered but missing
+  </Tab>
+</Tabs>
+
+### Documentation Problems
+
+<AccordionGroup>
+  <Accordion title="Note Not Saving">
+    **Auto-Save Issues:**
+    
+    **Immediate Actions:**
+    - Don't close browser/tab
+    - Don't refresh page
+    - Wait for internet connection to restore
+    - Click Save manually when connection returns
+    
+    **Prevention:**
+    - Check for "Draft Saved" indicator
+    - Don't rely solely on auto-save for long notes
+    - Save manually periodically (Ctrl/Cmd + S)
+    - Keep internet connection stable
+    
+    **Recovery:**
+    - Check Drafts folder in Visit Notes
+    - System retains last auto-saved version
+    - May lose last 30 seconds of typing if not saved
+  </Accordion>
+  
+  <Accordion title="Cannot Sign Note">
+    **Signing Issues:**
+    
+    **Common Causes:**
+    - Required fields not completed
+    - Missing diagnoses
+    - No billing codes selected
+    - Co-signature needed (residents/fellows/NPPs)
+    - Time documentation missing
+    
+    **Solution:**
+    - System will highlight missing fields in red
+    - Complete all required elements
+    - Verify billing code appropriateness
+    - Submit for co-signature if applicable
+  </Accordion>
+  
+  <Accordion title="Template Not Loading">
+    **Template Issues:**
+    
+    - Refresh page and try again
+    - Template may have been deleted
+    - Check if template is shared or personal
+    - Verify you have access to that template
+    - Create new template if original is corrupted
+  </Accordion>
+</AccordionGroup>
+
+### Prescription Issues
+
+<Tabs>
+  <Tab title="Cannot Send E-Prescription">
+    **E-Prescribe Troubleshooting:**
+    
+    **Controlled Substances:**
+    - DEA number must be on file
+    - EPCS (Electronic Prescribing of Controlled Substances) certification required
+    - 2FA may be required for controlled substances
+    - Some controlled substances can't be e-prescribed by law
+    
+    **Pharmacy Issues:**
+    - Verify pharmacy is in e-prescribe network
+    - Try sending to different pharmacy
+    - Pharmacy system may be offline
+    - Print prescription as backup
+    
+    **Drug Database:**
+    - Drug may not be in formulary
+    - Try generic name instead of brand
+    - Check spelling of medication
+    - System may be updating drug database
+  </Tab>
+  
+  <Tab title="Drug Interaction Alerts">
+    **Managing Alerts:**
+    
+    **Review Alert Seriously:**
+    - Never dismiss without reading
+    - Assess severity (critical, moderate, minor)
+    - Review patient-specific factors
+    
+    **Options:**
+    - Modify dose or medication
+    - Add monitoring parameters
+    - Document justification for overriding
+    - Consult pharmacist or drug reference
+    
+    **If Alert Seems Wrong:**
+    - Verify you selected correct medications
+    - Check for duplicate entries
+    - Report false positives to support
+  </Tab>
+</Tabs>
+
+### Referral Issues
+
+<AccordionGroup>
+  <Accordion title="Referral Not Sent">
+    **Transmission Issues:**
+    
+    - Check internet connection
+    - Verify receiving provider information
+    - Ensure required fields completed
+    - Check if awaiting authorization
+    - Look in "Drafts" folder
+    - Resend from referral details page
+  </Accordion>
+  
+  <Accordion title="Cannot Find Specialist">
+    **Provider Search:**
+    
+    - Broaden search terms
+    - Search by practice name
+    - Include nearby cities
+    - Filter by insurance accepted
+    - Request provider be added to directory (Admin)
+    - Use external referral option
+  </Accordion>
+  
+  <Accordion title="Referral Stuck">
+    **Status Not Updating:**
+    
+    - Specialist may not have responded yet
+    - Check if they requested more information
+    - Contact specialist office directly
+    - Resend referral if necessary
+    - Create manual entry if electronic fails
+  </Accordion>
+</AccordionGroup>
+
+## Mobile App Issues
+
+### Mobile App Troubleshooting
+
+<Tabs>
+  <Tab title="App Won't Open">
+    **Startup Issues:**
+    
+    1. **Force Close and Reopen:**
+       - iOS: Swipe up and away
+       - Android: Recent apps → swipe away
+    
+    2. **Restart Device:**
+       - Power off completely
+       - Wait 30 seconds
+       - Power back on
+    
+    3. **Update App:**
+       - Check App Store/Play Store for updates
+       - Install latest version
+    
+    4. **Reinstall App:**
+       - Delete app
+       - Restart device
+       - Reinstall from store
+       - Log back in
+  </Tab>
+  
+  <Tab title="Sync Issues">
+    **Data Not Syncing:**
+    
+    **Check Connection:**
+    - Verify internet connectivity (Wi-Fi or cellular)
+    - Airplane mode turned off
+    - Data/Wi-Fi enabled for Cuvris app
+    
+    **Force Sync:**
+    - Pull down to refresh in app
+    - Go to Settings → Sync Now
+    - Log out and back in
+    
+    **Storage Space:**
+    - Low device storage can prevent sync
+    - Free up space on device
+    - Clear app cache in settings
+  </Tab>
+  
+  <Tab title="Login Issues">
+    **Mobile Login Problems:**
+    
+    - Verify you're using correct email/password
+    - Check for typos (especially on mobile keyboard)
+    - Ensure caps lock is off
+    - Try typing in notes app first, then copy/paste
+    - Use web browser on phone as alternative
+    - Reset password if necessary
+    - Biometric login may need re-setup
+  </Tab>
+</Tabs>
+
+## Device & Integration Issues
+
+### Medical Device Connectivity
+
+<Card title="Device Not Syncing" icon="sensor">
+  **RPM Device Troubleshooting:**
+  
+  **Bluetooth Devices:**
+  1. Ensure Bluetooth is enabled on phone/tablet
+  2. Device must be within 30 feet
+  3. Turn device off and on
+  4. "Forget" device and re-pair
+  5. Check device battery
+  6. Update device firmware if available
+  
+  **Wi-Fi/Cellular Devices:**
+  1. Verify device connected to network
+  2. Check Wi-Fi password if changed
+  3. Restart device and router
+  4. Ensure cellular data plan active
+  5. Check for signal strength
+  
+  **Data Not Appearing in Cuvris:**
+  1. Reading may take up to 15 minutes to appear
+  2. Check if patient took reading correctly
+  3. Verify device is assigned to correct patient
+  4. Contact device manufacturer support
+  5. Report issue to Cuvris support
+</Card>
+
+### EHR Integration Issues
+
+<AccordionGroup>
+  <Accordion title="Data Not Syncing from EHR">
+    **Integration Sync Issues:**
+    
+    - Verify integration is active (Admin)
+    - Check last sync timestamp
+    - Manual sync may be required
+    - EHR system may be undergoing maintenance
+    - Contact IT to verify connection status
+    - Check integration logs for errors (Admin)
+  </Accordion>
+  
+  <Accordion title="Duplicate Patient Records">
+    **Patient Matching Issues:**
+    
+    - Merge duplicates if you have permission
+    - Contact admin to merge records
+    - Verify patient identifiers (DOB, MRN) match
+    - Update patient demographics for better matching
+    - Report matching issues to support for algorithm improvement
+  </Accordion>
+</AccordionGroup>
+
+## Error Messages
+
+### Common Error Messages
+
+<Tabs>
+  <Tab title="Permission Denied">
+    **"You don't have permission to access this"**
+    
+    **Meaning:** Your user role doesn't include access to this feature/patient
+    
+    **Solutions:**
+    - Verify you need this access for your job
+    - Request permission from administrator
+    - Check if patient is restricted (VIP, employee, etc.)
+    - Ensure you're in correct department
+  </Tab>
+  
+  <Tab title="Connection Error">
+    **"Unable to connect to server"**
+    
+    **Meaning:** Lost connection to Cuvris servers
+    
+    **Solutions:**
+    - Check internet connection
+    - Try refreshing page
+    - Wait a few minutes (may be temporary issue)
+    - Check system status page
+    - Try different network if available
+  </Tab>
+  
+  <Tab title="Session Expired">
+    **"Your session has expired"**
+    
+    **Meaning:** Logged out due to inactivity
+    
+    **Solutions:**
+    - Log back in
+    - Your work should be auto-saved
+    - Check drafts folder if working on note
+    - Stay active to prevent future timeouts
+  </Tab>
+  
+  <Tab title="Validation Error">
+    **"Please complete required fields"**
+    
+    **Meaning:** Form missing necessary information
+    
+    **Solutions:**
+    - Look for fields marked in red
+    - Check for asterisks (*) indicating required
+    - Scroll through entire form
+    - Ensure data format is correct (dates, phone numbers)
+  </Tab>
+</Tabs>
+
+## Browser Compatibility
+
+### Supported Browsers
+
+<Info>
+  Cuvris works best on modern, updated browsers
+</Info>
+
+**Fully Supported:**
+- ✅ Google Chrome (version 90+)
+- ✅ Microsoft Edge (version 90+)
+- ✅ Mozilla Firefox (version 88+)
+- ✅ Safari (version 14+)
+
+**Not Supported:**
+- ❌ Internet Explorer (any version)
+- ❌ Browsers older than 2 years
+- ❌ Mobile browsers in desktop mode (use mobile app instead)
+
+**Recommended:**
+- Use Google Chrome for best performance
+- Keep browser updated to latest version
+- Enable cookies and JavaScript
+- Allow pop-ups from cuvris.ai domain
+
+## Getting Additional Help
+
+### Still Having Issues?
+
+<CardGroup cols={2}>
+  <Card title="Check FAQ" icon="circle-question" href="/customer-onboarding/support/faq">
+    Browse frequently asked questions
+  </Card>
+  
+  <Card title="Contact Support" icon="headset" href="/customer-onboarding/support/contact-support">
+    Reach out to our support team for personalized help
+  </Card>
+  
+  <Card title="Submit Bug Report" icon="bug">
+    If you've found a bug, report it through Help → Report Issue in the platform
+  </Card>
+  
+  <Card title="Feature Request" icon="lightbulb">
+    Suggest improvements via Help → Request Feature
+  </Card>
+</CardGroup>
+
+<Tip>
+  **Pro Tip:** When contacting support, include:
+  - Description of the issue
+  - Steps to reproduce
+  - Browser and version
+  - Screenshots if applicable
+  - Error messages received
+  - What you've already tried
+  
+  This helps us resolve your issue faster!
+</Tip>

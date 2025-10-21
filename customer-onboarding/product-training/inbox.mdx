@@ -1,0 +1,799 @@
+---
+title: "Inbox & Communications"
+description: "Manage messages, notifications, and team communications"
+---
+
+## Inbox Overview
+
+The Cuvris Inbox is your centralized communication hub for all patient-related messages, team communications, system notifications, and alerts. It keeps you connected and ensures you never miss important information.
+
+## Accessing Your Inbox
+
+Navigate to the Inbox from:
+- Main navigation menu
+- Notification bell icon
+- Keyboard shortcut: `Cmd/Ctrl + I`
+- Direct link: `https://app.cuvris.ai/inbox`
+
+### Inbox Layout
+
+<CardGroup cols={2}>
+  <Card title="Message List" icon="list">
+    Left panel showing:
+    - All messages chronologically
+    - Unread count badge
+    - Message preview
+    - Sender information
+    - Timestamp
+    - Priority indicators
+  </Card>
+  
+  <Card title="Message Detail" icon="envelope-open">
+    Right panel displaying:
+    - Full message content
+    - Sender details and context
+    - Patient information (if applicable)
+    - Attachments
+    - Message thread history
+    - Quick action buttons
+  </Card>
+  
+  <Card title="Folders & Filters" icon="folder">
+    Organize messages:
+    - Inbox (default)
+    - Starred
+    - Sent
+    - Archived
+    - Deleted
+    - Custom folders
+  </Card>
+  
+  <Card title="Search & Sort" icon="magnifying-glass">
+    Find messages quickly:
+    - Search by sender, patient, or keyword
+    - Filter by date, type, priority
+    - Sort options
+    - Saved searches
+  </Card>
+</CardGroup>
+
+## Message Types
+
+### Patient Messages
+
+<Tabs>
+  <Tab title="Direct Patient Messages">
+    **Messages from Patients**
+    
+    Patients can send secure messages about:
+    - General questions
+    - Symptoms or concerns
+    - Medication questions
+    - Appointment requests
+    - Test result questions
+    - Prescription refill requests
+    
+    **Patient Message Features:**
+    - HIPAA-compliant secure messaging
+    - Read receipts
+    - Response tracking
+    - Patient portal integration
+    - Auto-categorization by topic
+    
+    <Info>
+      Patient messages are marked with a 👤 icon for easy identification
+    </Info>
+  </Tab>
+  
+  <Tab title="Patient Notifications">
+    **System-Generated Patient Alerts**
+    
+    Automated notifications about:
+    - Appointment confirmations/cancellations
+    - Lab results available for review
+    - Prescription ready for pickup
+    - Upcoming appointment reminders
+    - Form submissions
+    - Portal activity
+    
+    These are informational and typically don't require action
+  </Tab>
+  
+  <Tab title="Patient Care Alerts">
+    **Clinical Alerts**
+    
+    Important patient-related notifications:
+    - Critical lab values
+    - Abnormal vital signs
+    - Medication alerts (interactions, allergies)
+    - Remote monitoring alerts
+    - ED visits or hospitalizations
+    - Missed appointments
+    
+    <Warning>
+      Critical alerts appear in red and require acknowledgment
+    </Warning>
+  </Tab>
+</Tabs>
+
+### Team Communications
+
+<AccordionGroup>
+  <Accordion title="Provider-to-Provider" defaultOpen>
+    **Inter-Provider Messaging**
+    
+    Communicate with colleagues about:
+    - Patient consultations
+    - Care coordination
+    - Referral discussions
+    - Clinical questions
+    - Coverage arrangements
+    - Case discussions
+    
+    **Features:**
+    - Tag specific providers with @mentions
+    - Attach patient charts for context
+    - Mark as urgent if time-sensitive
+    - Create group conversations
+    - Video call option for complex discussions
+  </Accordion>
+  
+  <Accordion title="Care Team Messages">
+    **Team Coordination**
+    
+    Messages within patient care teams:
+    - Nurses, physicians, specialists working together
+    - Shared patient updates
+    - Task assignments
+    - Care plan modifications
+    - Team meetings and huddles
+    
+    All team members see the conversation thread
+  </Accordion>
+  
+  <Accordion title="Departmental Communications">
+    **Department-Wide Messages**
+    
+    Broadcast to entire department:
+    - Policy updates
+    - Schedule changes
+    - Training announcements
+    - Quality improvement initiatives
+    - Department meetings
+    
+    Can be sent by administrators or department leaders
+  </Accordion>
+</AccordionGroup>
+
+### System Notifications
+
+<Card title="Platform Notifications" icon="bell">
+  **Automated System Messages:**
+  
+  - Workflow status changes
+  - Task assignments
+  - Deadline reminders
+  - Report generation completions
+  - Integration updates
+  - Security alerts
+  - Feature announcements
+  - Scheduled maintenance notices
+  
+  Configure notification preferences in Settings
+</Card>
+
+## Reading Messages
+
+### Message Details
+
+When you open a message, you'll see:
+
+<Tabs>
+  <Tab title="Message Header">
+    **Key Information**
+    
+    - **From:** Sender name and role
+    - **To:** Recipients (you + others if group message)
+    - **Subject:** Message topic
+    - **Date/Time:** When sent
+    - **Priority:** Normal, High, Urgent
+    - **Category:** Auto-assigned message type
+    - **Patient:** Associated patient (if applicable)
+    
+    Click patient name to open chart in new tab
+  </Tab>
+  
+  <Tab title="Message Body">
+    **Content**
+    
+    - Full message text
+    - Formatted content (bold, lists, etc.)
+    - Embedded images or screenshots
+    - Links to patient records or documents
+    - Previous messages in thread (if reply)
+    
+    Messages support rich text formatting for clarity
+  </Tab>
+  
+  <Tab title="Attachments">
+    **Files & Documents**
+    
+    Common attachments:
+    - Lab results (PDF)
+    - Imaging reports
+    - Consent forms
+    - Patient education materials
+    - External records
+    
+    **Actions:**
+    - Download
+    - Preview (without downloading)
+    - Print
+    - Add to patient chart
+    - Forward to others
+  </Tab>
+  
+  <Tab title="Actions">
+    **Quick Actions**
+    
+    - Reply
+    - Reply All (if group message)
+    - Forward
+    - Print
+    - Archive
+    - Delete
+    - Mark as Unread
+    - Star/Flag
+    - Move to Folder
+    - Create Task
+  </Tab>
+</Tabs>
+
+## Sending Messages
+
+### Compose New Message
+
+<Steps>
+  <Step title="Click Compose">
+    Click **+ New Message** or **Compose** button
+  </Step>
+  
+  <Step title="Select Recipients">
+    **To:** Field options:
+    - Type name to search providers
+    - Select from recent contacts
+    - Choose from care team
+    - Select department or group
+    - Add patient (for patient messages)
+    
+    **CC:** Add others who should see message but aren't primary recipients
+    
+    <Tip>
+      Use @mention to tag specific people in group messages
+    </Tip>
+  </Step>
+  
+  <Step title="Choose Patient Context">
+    If message is about a specific patient:
+    - Click **Link Patient**
+    - Search and select patient
+    - Patient name appears in subject line
+    - Recipient can quick-view patient chart
+    
+    <Info>
+      Linking patient provides important context and allows easy chart access
+    </Info>
+  </Step>
+  
+  <Step title="Write Subject">
+    Clear, concise subject line:
+    - Indicate topic
+    - Include urgency if applicable
+    - Patient name (if linked, auto-populated)
+    
+    **Good Examples:**
+    - "URGENT: Critical potassium for Smith, John"
+    - "Cardiology consult question - Doe, Jane"
+    - "Coverage needed for tomorrow AM clinic"
+  </Step>
+  
+  <Step title="Compose Message">
+    Write your message:
+    - Be clear and concise
+    - Include relevant clinical details
+    - State specific questions or actions needed
+    - Use formatting for readability
+    - Add bullet points or numbered lists
+    
+    **Formatting Options:**
+    - Bold, italic, underline
+    - Bulleted or numbered lists
+    - Links
+    - Text size and color
+  </Step>
+  
+  <Step title="Attach Files">
+    Add attachments if needed:
+    - Click attachment icon
+    - Browse files or drag-and-drop
+    - Select from patient chart
+    - Add from recent documents
+    
+    **Supported File Types:**
+    - PDF, DOCX, XLSX
+    - Images (JPG, PNG)
+    - DICOM (medical imaging)
+    - CSV, XML
+  </Step>
+  
+  <Step title="Set Priority">
+    Indicate urgency:
+    - **Normal** - Standard communication
+    - **High** - Important, review within 4 hours
+    - **Urgent** - Critical, immediate attention needed
+    
+    <Warning>
+      Reserve "Urgent" for true emergencies requiring immediate response
+    </Warning>
+  </Step>
+  
+  <Step title="Send">
+    - Review recipients and content
+    - Click **Send**
+    - Message appears in recipient's inbox immediately
+    - Copy saved in your "Sent" folder
+    - Read receipts enabled (can see when read)
+  </Step>
+</Steps>
+
+### Message Templates
+
+<Info>
+  Save time with pre-written message templates for common communications
+</Info>
+
+<AccordionGroup>
+  <Accordion title="Use Templates">
+    **Apply Saved Templates:**
+    
+    1. While composing message, click **Templates**
+    2. Browse available templates
+    3. Select appropriate template
+    4. Content auto-fills in message body
+    5. Customize as needed
+    6. Send as normal
+    
+    **Common Templates:**
+    - Lab result notification (normal)
+    - Lab result notification (abnormal)
+    - Referral acknowledgment
+    - Appointment reminder
+    - Prescription ready notification
+    - Follow-up appointment needed
+  </Accordion>
+  
+  <Accordion title="Create Custom Templates">
+    **Build Your Own:**
+    
+    1. Compose a message you send frequently
+    2. Click **Save as Template**
+    3. Name your template
+    4. Choose category
+    5. Set access (personal or share with team)
+    6. Save
+    
+    Template available for future use with one click
+  </Accordion>
+</AccordionGroup>
+
+### Smart Compose Features
+
+<Tabs>
+  <Tab title="Auto-Complete">
+    **Type Faster**
+    
+    - Recipient names auto-complete as you type
+    - Recent patients suggested
+    - Common phrases predicted
+    - Medical terminology recognized
+  </Tab>
+  
+  <Tab title="Suggested Responses">
+    **Quick Replies**
+    
+    For certain message types, system suggests responses:
+    - "Acknowledged"
+    - "Will follow up within 24 hours"
+    - "Additional information needed"
+    - "Reviewed and agree"
+    
+    Click suggestion to auto-fill, then edit/send
+  </Tab>
+  
+  <Tab title="Smart Patient Linking">
+    **Auto-Detect Patients**
+    
+    System recognizes patient names or IDs in message:
+    - Suggests linking to patient chart
+    - Verifies patient match
+    - One-click to link
+    
+    Prevents errors and speeds up workflow
+  </Tab>
+</Tabs>
+
+## Managing Your Inbox
+
+### Organizing Messages
+
+<Tabs>
+  <Tab title="Folders">
+    **Built-In Folders:**
+    
+    - **Inbox** - All incoming messages
+    - **Starred** - Flagged important messages
+    - **Sent** - Messages you've sent
+    - **Archived** - Old messages kept for reference
+    - **Deleted** - Trash (auto-delete after 30 days)
+    
+    **Custom Folders:**
+    - Create folders for projects, departments, or topics
+    - Drag messages to folders
+    - Set up auto-filing rules
+    - Color-code for visual organization
+  </Tab>
+  
+  <Tab title="Labels & Tags">
+    **Categorize Messages**
+    
+    Apply labels:
+    - By topic (Clinical, Administrative, Personal)
+    - By priority (To-Do, FYI, Urgent)
+    - By project or initiative
+    - Custom tags you create
+    
+    One message can have multiple labels
+    Filter inbox by label to view related messages
+  </Tab>
+  
+  <Tab title="Filters & Rules">
+    **Automate Organization**
+    
+    Set up rules to auto-process messages:
+    
+    **Example Rules:**
+    - "If from [Pharmacy] → Move to [Prescriptions] folder"
+    - "If subject contains 'Lab Result' → Label as [Results]"
+    - "If priority is Urgent → Star and notify via SMS"
+    - "If from patient → Auto-reply with office hours"
+    
+    Create rules in Settings → Inbox → Rules
+  </Tab>
+  
+  <Tab title="Archive vs. Delete">
+    **Clean Up Inbox**
+    
+    **Archive:**
+    - Removes from main inbox
+    - Keeps message searchable
+    - Can retrieve anytime
+    - Use for messages you're done with but may need later
+    
+    **Delete:**
+    - Moves to Deleted folder
+    - Auto-purge after 30 days
+    - Can restore within 30 days
+    - Use for spam, duplicates, truly unnecessary messages
+    
+    <Tip>
+      When in doubt, archive instead of delete
+    </Tip>
+  </Tab>
+</Tabs>
+
+### Inbox Views
+
+<CardGroup cols={2}>
+  <Card title="Unread Only" icon="envelope">
+    Filter to show only unread messages
+    - Quick way to see what needs attention
+    - Clears clutter of read items
+    - Toggle on/off
+  </Card>
+  
+  <Card title="Priority View" icon="flag">
+    Show high-priority messages first
+    - Urgent messages at top
+    - Then high priority
+    - Then normal
+    - Ensures critical items seen first
+  </Card>
+  
+  <Card title="By Patient" icon="user">
+    Group messages by patient
+    - See all communication about specific patient
+    - Useful for care coordination
+    - Chronological thread view
+  </Card>
+  
+  <Card title="By Sender" icon="users">
+    Group by who sent message
+    - See all messages from specific person
+    - Track conversations
+    - Team communication patterns
+  </Card>
+</CardGroup>
+
+## Search & Find
+
+### Search Functionality
+
+<Tabs>
+  <Tab title="Basic Search">
+    **Quick Search Bar**
+    
+    Type in search box to find:
+    - Sender name
+    - Patient name
+    - Keywords in subject or body
+    - Date
+    
+    Results appear instantly as you type
+    
+    **Search Tips:**
+    - Use quotes for exact phrase: "chest pain"
+    - Multiple terms: Shows messages containing all terms
+    - Works across all folders
+  </Tab>
+  
+  <Tab title="Advanced Search">
+    **Detailed Filtering**
+    
+    Click "Advanced Search" for filters:
+    - **Date Range:** Last 7 days, last month, custom range
+    - **Sender:** Specific person or group
+    - **Patient:** Messages about specific patient
+    - **Has Attachments:** Yes/No
+    - **Priority:** Normal, High, Urgent
+    - **Read Status:** Read, Unread, or All
+    - **Folder:** Specific folder or all folders
+    - **Labels:** Messages with specific tags
+    
+    Combine multiple filters for precise results
+  </Tab>
+  
+  <Tab title="Saved Searches">
+    **Quick Access to Common Searches**
+    
+    Save frequently-used searches:
+    1. Perform a search with desired filters
+    2. Click "Save Search"
+    3. Name your search
+    4. Access from Saved Searches menu
+    
+    **Example Saved Searches:**
+    - "Urgent messages last 24 hours"
+    - "All messages from Dr. Smith"
+    - "Lab results this week"
+    - "Unread patient messages"
+  </Tab>
+</Tabs>
+
+## Notifications
+
+### Notification Settings
+
+<AccordionGroup>
+  <Accordion title="In-App Notifications">
+    **Within Cuvris Platform**
+    
+    - Badge counter on Inbox icon
+    - Desktop notifications (if browser allows)
+    - Sound alerts (configurable)
+    - Banner notifications for urgent items
+    
+    Settings → Notifications → In-App
+  </Accordion>
+  
+  <Accordion title="Email Notifications">
+    **External Email Alerts**
+    
+    Options:
+    - **Immediate:** Email for every message
+    - **Digest:** Hourly or daily summary
+    - **Urgent Only:** Email only for high-priority
+    - **Off:** No email notifications
+    
+    Separate settings for:
+    - Patient messages
+    - Provider messages
+    - System notifications
+    
+    Settings → Notifications → Email
+  </Accordion>
+  
+  <Accordion title="SMS/Text Notifications">
+    **Mobile Text Alerts**
+    
+    Configure SMS for:
+    - Critical alerts only (recommended)
+    - High priority messages
+    - Specific message types
+    - On-call urgent items
+    
+    <Info>
+      SMS notifications are limited to most critical items to avoid alert fatigue
+    </Info>
+    
+    Settings → Notifications → SMS
+  </Accordion>
+  
+  <Accordion title="Do Not Disturb">
+    **Quiet Hours**
+    
+    Set times when notifications are paused:
+    - Define start and end times
+    - Select days of week
+    - Critical alerts still come through
+    - All other notifications held until DND ends
+    
+    **Example:** Mon-Fri 10 PM - 7 AM, All day weekends
+    
+    Settings → Notifications → Do Not Disturb
+  </Accordion>
+</AccordionGroup>
+
+### Managing Alert Fatigue
+
+<Card title="Reduce Information Overload" icon="volume-xmark">
+  **Best Practices:**
+  
+  1. **Prioritize Wisely** - Not everything needs urgent notification
+  2. **Use Digests** - Batch non-urgent items into daily summary
+  3. **Filter Aggressively** - Auto-file routine messages
+  4. **Unsubscribe** - Opt out of unnecessary system notifications
+  5. **Set DND Hours** - Protect your personal time
+  6. **Review Weekly** - Adjust settings based on what's working
+  7. **Leverage Rules** - Auto-handle routine messages
+  8. **Team Coordination** - Ensure coverage so you can truly disconnect
+</Card>
+
+## Collaboration Features
+
+### Team Messaging
+
+<Tabs>
+  <Tab title="Group Conversations">
+    **Multi-Person Discussions**
+    
+    - Add multiple recipients to message
+    - Everyone sees entire thread
+    - Reply All keeps group looped in
+    - Add/remove people mid-conversation
+    - Name the conversation for clarity
+    
+    Ideal for:
+    - Care team coordination
+    - Complex patient discussions
+    - Project collaboration
+    - Department communications
+  </Tab>
+  
+  <Tab title="@Mentions">
+    **Direct Attention**
+    
+    In group messages, use @mentions:
+    - Type @ followed by person's name
+    - They receive special notification
+    - Their name highlighted in message
+    - Ensures specific person sees request
+    
+    Example: "@Dr.Smith, can you weigh in on this treatment plan?"
+  </Tab>
+  
+  <Tab title="Patient Care Conversations">
+    **Care Team Threads**
+    
+    Automatic team messaging for patients:
+    - All providers on care team included
+    - Shared context of patient
+    - Chronological conversation history
+    - Documented in patient chart
+    - Handoff communication tool
+  </Tab>
+</Tabs>
+
+### Secure Messaging Compliance
+
+<Warning>
+  All messages in Cuvris are HIPAA-compliant and encrypted
+</Warning>
+
+**Security Features:**
+- End-to-end encryption
+- Secure message storage
+- Audit trail of all communications
+- Automatic session timeout
+- No PHI in email notifications (just "You have a new message")
+- Access controls based on user permissions
+
+**Best Practices:**
+- Never send PHI via external email
+- Use Cuvris inbox for all patient-related communication
+- Don't screenshot messages containing PHI
+- Log out when leaving workstation
+- Report suspected security incidents immediately
+
+## Mobile Inbox
+
+### Mobile App Features
+
+Access inbox on iOS or Android app:
+
+<CardGroup cols={2}>
+  <Card title="Push Notifications" icon="mobile">
+    Instant alerts on your phone:
+    - Configure which alerts push to mobile
+    - Different from desktop settings
+    - Customize by message priority
+    - Vibration and sound options
+  </Card>
+  
+  <Card title="Offline Access" icon="wifi">
+    - Recent messages cached for offline viewing
+    - Compose drafts offline
+    - Messages send when connection restored
+    - Download important messages for offline access
+  </Card>
+  
+  <Card title="Quick Actions" icon="bolt">
+    - Swipe to archive or delete
+    - Long-press for more options
+    - Voice-to-text message composition
+    - Quick reply suggestions
+  </Card>
+  
+  <Card title="Optimized Interface" icon="mobile-screen">
+    - Touch-friendly design
+    - Simplified layout for small screens
+    - Bottom navigation
+    - Collapsible headers
+  </Card>
+</CardGroup>
+
+## Best Practices
+
+<Card title="Inbox Management Tips" icon="lightbulb">
+  **Stay on Top of Communications:**
+  
+  1. **Inbox Zero** - Process inbox daily, aim to empty it
+  2. **Immediate Triage** - Read and categorize new messages promptly
+  3. **Use Folders** - Don't let everything pile up in inbox
+  4. **Star Important** - Flag items needing follow-up
+  5. **Set Aside Time** - Dedicate blocks for message responses
+  6. **Templates for Common Replies** - Save time on routine messages
+  7. **Turn Off Unnecessary Notifications** - Reduce distractions
+  8. **Search Before Asking** - Check message history for answers
+  9. **Clear Subject Lines** - Help recipients understand urgency
+  10. **Professional Tone** - Even in quick messages, maintain professionalism
+</Card>
+
+## Next Steps
+
+<CardGroup cols={2}>
+  <Card
+    title="Patient Management"
+    icon="users"
+    href="/customer-onboarding/product-training/patients"
+  >
+    Learn to manage patient records effectively
+  </Card>
+  
+  <Card
+    title="Visit Notes"
+    icon="file-medical"
+    href="/customer-onboarding/product-training/visit-notes"
+  >
+    Master clinical documentation
+  </Card>
+</CardGroup>

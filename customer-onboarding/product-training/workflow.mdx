@@ -1,0 +1,667 @@
+---
+title: "Workflow Management"
+description: "Master patient workflow from intake to discharge"
+---
+
+## Workflow Management Overview
+
+The Workflow module in Cuvris helps you manage the entire patient journey, from initial referral through care delivery to discharge and follow-up. It provides visibility into patient status, automates routine tasks, and ensures nothing falls through the cracks.
+
+## Understanding Patient Workflow
+
+### The Patient Journey
+
+<Steps>
+  <Step title="Referral/Intake">
+    Patient enters the system through:
+    - External referral
+    - Direct registration
+    - Emergency admission
+    - Transfer from another facility
+  </Step>
+  
+  <Step title="Assessment">
+    Initial evaluation and triage:
+    - Clinical assessment
+    - Risk stratification
+    - Care team assignment
+    - Treatment plan development
+  </Step>
+  
+  <Step title="Active Care">
+    Ongoing treatment and monitoring:
+    - Regular appointments
+    - Interventions and procedures
+    - Medication management
+    - Progress monitoring
+  </Step>
+  
+  <Step title="Transition Planning">
+    Preparing for next phase:
+    - Discharge planning
+    - Follow-up scheduling
+    - Care coordination
+    - Education and resources
+  </Step>
+  
+  <Step title="Discharge/Closure">
+    Care episode completion:
+    - Final assessment
+    - Summary documentation
+    - Transition of care
+    - Post-discharge follow-up
+  </Step>
+</Steps>
+
+## Workflow Dashboard
+
+### Main Workflow View
+
+<Tabs>
+  <Tab title="Kanban Board">
+    **Visual Workflow Management**
+    
+    Patients organized in columns by status:
+    
+    | New Referrals | Assessment | Active Care | Pending Discharge | Completed |
+    |--------------|------------|-------------|-------------------|-----------|
+    | 5 patients | 8 patients | 23 patients | 4 patients | 12 patients |
+    
+    **Features:**
+    - Drag and drop patients between stages
+    - Color-coded by priority or condition
+    - Quick patient details on hover
+    - Filters by department, provider, date
+    - Team member avatars show assignments
+    
+    <Tip>
+      Drag a patient card to a new column to update their workflow status automatically
+    </Tip>
+  </Tab>
+  
+  <Tab title="List View">
+    **Detailed Patient Table**
+    
+    Comprehensive view with sortable columns:
+    - Patient name and ID
+    - Current workflow stage
+    - Days in current stage
+    - Assigned provider
+    - Priority level
+    - Next action required
+    - Due date
+    
+    **Actions:**
+    - Click row to open patient chart
+    - Bulk actions for multiple patients
+    - Export to Excel/CSV
+    - Create custom filtered views
+  </Tab>
+  
+  <Tab title="Timeline View">
+    **Chronological Overview**
+    
+    See patient progression over time:
+    - Horizontal timeline by date
+    - Patient journey milestones
+    - Upcoming appointments and deadlines
+    - Historical transitions
+    - Forecasted completion dates
+    
+    Useful for:
+    - Length of stay tracking
+    - Identifying bottlenecks
+    - Resource planning
+  </Tab>
+  
+  <Tab title="Analytics">
+    **Performance Metrics**
+    
+    Key workflow indicators:
+    - Average time per stage
+    - Completion rates
+    - Bottleneck identification
+    - Provider productivity
+    - Patient outcomes
+    
+    <Info>
+      Use analytics to optimize your workflow and identify improvement opportunities
+    </Info>
+  </Tab>
+</Tabs>
+
+## Workflow Stages
+
+### Configurable Workflow Stages
+
+Each organization can customize workflow stages. Common configurations:
+
+<AccordionGroup>
+  <Accordion title="New Referrals" defaultOpen>
+    **Incoming Patients**
+    
+    **Tasks:**
+    - Review referral documentation
+    - Verify insurance eligibility
+    - Assess urgency and priority
+    - Assign to appropriate provider
+    - Schedule initial assessment
+    
+    **Automated Actions:**
+    - Acknowledgment sent to referring provider
+    - Patient notification of receipt
+    - Insurance verification triggered
+    
+    **SLA:** Review within 24-48 hours
+  </Accordion>
+  
+  <Accordion title="Scheduling">
+    **Appointment Coordination**
+    
+    **Tasks:**
+    - Find available appointment slot
+    - Contact patient to schedule
+    - Send confirmation and reminders
+    - Prepare necessary documentation
+    - Coordinate with ancillary services
+    
+    **Automated Actions:**
+    - Appointment reminders (48hrs, 24hrs, 2hrs)
+    - Pre-visit questionnaires sent
+    - Intake forms emailed
+    
+    **SLA:** Schedule within 7 days (routine), 48 hours (urgent)
+  </Accordion>
+  
+  <Accordion title="Assessment">
+    **Initial Evaluation**
+    
+    **Tasks:**
+    - Conduct clinical assessment
+    - Review medical history
+    - Order diagnostic tests
+    - Develop initial care plan
+    - Obtain informed consent
+    
+    **Documentation Required:**
+    - H&P (History & Physical)
+    - Problem list
+    - Medication reconciliation
+    - Risk assessment
+    
+    **SLA:** Complete within visit day
+  </Accordion>
+  
+  <Accordion title="Active Treatment">
+    **Ongoing Care Delivery**
+    
+    **Tasks:**
+    - Implement treatment plan
+    - Monitor progress and response
+    - Adjust interventions as needed
+    - Coordinate with care team
+    - Document all encounters
+    
+    **Monitoring:**
+    - Regular follow-up appointments
+    - Lab and test result review
+    - Medication adherence
+    - Side effect monitoring
+    
+    **Duration:** Varies by condition and treatment protocol
+  </Accordion>
+  
+  <Accordion title="Discharge Planning">
+    **Transition Preparation**
+    
+    **Tasks:**
+    - Assess readiness for discharge
+    - Coordinate post-discharge care
+    - Arrange follow-up appointments
+    - Provide patient education
+    - Complete discharge summary
+    
+    **Requirements:**
+    - Discharge criteria met
+    - Follow-up scheduled
+    - Prescriptions provided
+    - Patient education completed
+    - Transportation arranged (if needed)
+    
+    **SLA:** Planning begins 48-72 hours before expected discharge
+  </Accordion>
+  
+  <Accordion title="Completed">
+    **Care Episode Closed**
+    
+    **Final Steps:**
+    - Final documentation complete
+    - Discharge summary sent to PCP
+    - Follow-up scheduled
+    - Patient satisfaction survey sent
+    - Billing finalized
+    
+    **Post-Discharge:**
+    - Follow-up call within 72 hours
+    - Monitor for readmissions
+    - Track outcomes
+  </Accordion>
+</AccordionGroup>
+
+## Managing Patient Workflow
+
+### Moving Patients Through Workflow
+
+<Tabs>
+  <Tab title="Manual Updates">
+    **Update Patient Status**
+    
+    <Steps>
+      <Step title="Select Patient">
+        Click on patient card or row
+      </Step>
+      
+      <Step title="Change Status">
+        - In Kanban view: Drag to new column
+        - In any view: Click "Change Status" button
+        - Select new workflow stage
+      </Step>
+      
+      <Step title="Add Notes">
+        Optional: Add transition notes explaining reason for status change
+      </Step>
+      
+      <Step title="Assign Tasks">
+        Automatically or manually assign next tasks based on new status
+      </Step>
+      
+      <Step title="Notify Team">
+        System sends notifications to relevant team members
+      </Step>
+    </Steps>
+  </Tab>
+  
+  <Tab title="Automated Transitions">
+    **Rule-Based Automation**
+    
+    Set up automatic workflow advancement:
+    
+    **Trigger Examples:**
+    - Assessment completed → Move to Active Care
+    - All discharge criteria met → Move to Discharge Planning
+    - Discharge summary signed → Move to Completed
+    - 30 days without activity → Flag for review
+    
+    **Configuration:**
+    Settings → Workflow → Automation Rules
+    
+    <Warning>
+      Always review automated transitions to ensure clinical appropriateness
+    </Warning>
+  </Tab>
+  
+  <Tab title="Bulk Actions">
+    **Manage Multiple Patients**
+    
+    Select multiple patients to:
+    - Change status in bulk
+    - Assign to provider
+    - Update priority level
+    - Schedule appointments
+    - Send communications
+    - Generate reports
+    
+    <Tip>
+      Use filters to select patients meeting specific criteria before bulk actions
+    </Tip>
+  </Tab>
+</Tabs>
+
+## Task Management
+
+### Workflow Tasks
+
+Each workflow stage can have associated tasks:
+
+<Card title="Task Types" icon="list-check">
+  **Clinical Tasks**
+  - Complete assessment
+  - Review lab results
+  - Update care plan
+  - Sign off on orders
+  
+  **Administrative Tasks**
+  - Verify insurance
+  - Obtain authorizations
+  - Schedule appointments
+  - Prepare documentation
+  
+  **Communication Tasks**
+  - Contact patient
+  - Update referring provider
+  - Notify care team
+  - Send education materials
+</Card>
+
+### Task Assignment
+
+<AccordionGroup>
+  <Accordion title="Automatic Assignment">
+    Tasks automatically assigned based on:
+    - Workflow stage entry
+    - Patient care team composition
+    - Role-based responsibilities
+    - Round-robin distribution
+    - Workload balancing
+  </Accordion>
+  
+  <Accordion title="Manual Assignment">
+    Assign tasks to specific team members:
+    1. Click on task
+    2. Select "Assign to..."
+    3. Choose team member
+    4. Set due date and priority
+    5. Add instructions or notes
+  </Accordion>
+  
+  <Accordion title="Task Dependencies">
+    Create task sequences:
+    - Task B can't start until Task A complete
+    - Parallel tasks can run simultaneously
+    - Conditional tasks based on outcomes
+    - Milestone tasks mark major completions
+  </Accordion>
+</AccordionGroup>
+
+### Task Tracking
+
+<Tabs>
+  <Tab title="My Tasks">
+    **Personal Task List**
+    
+    View all tasks assigned to you:
+    - Overdue (red highlight)
+    - Due today (orange)
+    - Due this week (yellow)
+    - Future tasks (white)
+    
+    Sort by:
+    - Priority
+    - Due date
+    - Patient
+    - Task type
+  </Tab>
+  
+  <Tab title="Team Tasks">
+    **Department Overview**
+    
+    See all tasks for your team:
+    - Unassigned tasks
+    - Each team member's workload
+    - Overdue items
+    - Task distribution
+    
+    Managers can reassign or help balance workload
+  </Tab>
+  
+  <Tab title="Task Details">
+    **Individual Task View**
+    
+    Each task shows:
+    - Patient context
+    - Task description and instructions
+    - Due date and priority
+    - Assigned to (with option to reassign)
+    - Related documents or orders
+    - Comments and notes
+    - Completion status
+  </Tab>
+</Tabs>
+
+## Workflow Filters & Views
+
+### Custom Filters
+
+<CardGroup cols={2}>
+  <Card title="By Priority" icon="exclamation">
+    - Urgent (< 24 hours)
+    - High (< 3 days)
+    - Normal (< 7 days)
+    - Low (> 7 days)
+  </Card>
+  
+  <Card title="By Provider" icon="user-doctor">
+    - Assigned to me
+    - My team
+    - Specific provider
+    - Unassigned
+  </Card>
+  
+  <Card title="By Department" icon="building">
+    - My department only
+    - Multiple departments
+    - Cross-departmental patients
+  </Card>
+  
+  <Card title="By Date Range" icon="calendar">
+    - Added today
+    - This week
+    - This month
+    - Custom date range
+  </Card>
+</CardGroup>
+
+### Saved Views
+
+<Info>
+  Create and save custom filtered views for quick access
+</Info>
+
+**Popular Saved Views:**
+- "My Urgent Patients" - High priority, assigned to me
+- "Pending Discharge" - Patients in discharge planning stage
+- "Overdue Tasks" - Any patient with overdue tasks
+- "New This Week" - Patients added in last 7 days
+- "No Activity 30 Days" - Stale patients needing review
+
+## Workflow Automation
+
+### Automated Workflows
+
+<Tabs>
+  <Tab title="Standard Protocols">
+    **Pre-Built Workflows**
+    
+    Common clinical pathways:
+    - Post-operative care
+    - Chronic disease management
+    - Preventive care visits
+    - Diagnostic workup protocols
+    
+    Each protocol includes:
+    - Defined stages
+    - Standard tasks per stage
+    - Time-based milestones
+    - Quality checkpoints
+  </Tab>
+  
+  <Tab title="Custom Workflows">
+    **Build Your Own**
+    
+    Create specialized workflows:
+    1. Define stages
+    2. Set tasks for each stage
+    3. Configure transition rules
+    4. Add automated actions
+    5. Set notifications
+    6. Test and activate
+    
+    Access: Settings → Workflow → Create Custom Workflow
+  </Tab>
+  
+  <Tab title="Conditional Logic">
+    **Smart Automation**
+    
+    Set up "if-then" rules:
+    - If lab value abnormal → notify provider + create follow-up task
+    - If no response in 48 hours → escalate to supervisor
+    - If assessment score high → expedite to active care
+    - If all criteria met → auto-advance to next stage
+  </Tab>
+</Tabs>
+
+### Workflow Notifications
+
+<Card title="Stay Informed" icon="bell">
+  **Automatic Notifications For:**
+  
+  - Patient entering new workflow stage
+  - Tasks assigned to you
+  - Upcoming deadlines (24-hour warning)
+  - Overdue tasks
+  - Workflow bottlenecks
+  - Completed care episodes
+  - Exceptional events requiring attention
+  
+  Configure in Settings → Notifications → Workflow
+</Card>
+
+## Reporting & Analytics
+
+### Workflow Reports
+
+<AccordionGroup>
+  <Accordion title="Length of Stay">
+    **Track Time in Each Stage**
+    
+    - Average days per workflow stage
+    - Outliers requiring attention
+    - Trends over time
+    - Comparison to benchmarks
+    
+    Use to identify bottlenecks and optimize flow
+  </Accordion>
+  
+  <Accordion title="Throughput">
+    **Volume Metrics**
+    
+    - Patients entering system per period
+    - Patients completing care episodes
+    - Current census by stage
+    - Capacity utilization
+    
+    Helps with resource planning and staffing
+  </Accordion>
+  
+  <Accordion title="Task Completion">
+    **Productivity Metrics**
+    
+    - On-time task completion rate
+    - Average time to complete tasks
+    - Overdue task trends
+    - Individual and team performance
+    
+    Identify training needs and process improvements
+  </Accordion>
+  
+  <Accordion title="Quality Indicators">
+    **Outcome Measures**
+    
+    - Readmission rates
+    - Patient satisfaction scores
+    - Clinical outcomes by protocol
+    - Compliance with care guidelines
+    
+    Demonstrates quality of care delivery
+  </Accordion>
+</AccordionGroup>
+
+## Best Practices
+
+<Card title="Workflow Optimization Tips" icon="lightbulb">
+  **Maximize Efficiency:**
+  
+  1. **Daily Standup** - Review workflow board with team each morning
+  2. **Clear Ownership** - Every patient assigned to primary care team member
+  3. **Timely Updates** - Move patients through stages promptly
+  4. **Address Bottlenecks** - Proactively resolve stuck patients
+  5. **Use Automation** - Let system handle routine transitions
+  6. **Monitor SLAs** - Track adherence to service level agreements
+  7. **Regular Audits** - Weekly review of workflow metrics
+  8. **Continuous Improvement** - Adjust protocols based on data
+  9. **Team Communication** - Use comments/notes to keep team informed
+  10. **Patient-Centered** - Always prioritize patient needs and outcomes
+</Card>
+
+## Troubleshooting
+
+### Common Workflow Issues
+
+<AccordionGroup>
+  <Accordion title="Patient Stuck in Stage">
+    **Issue:** Patient not progressing through workflow
+    
+    **Potential Causes:**
+    - Outstanding tasks not completed
+    - Missing documentation
+    - Awaiting test results or authorizations
+    - No provider assignment
+    
+    **Solution:**
+    - Review task list for patient
+    - Check for blockers in patient notes
+    - Manually advance if appropriate
+    - Escalate to care team if needed
+  </Accordion>
+  
+  <Accordion title="Tasks Not Appearing">
+    **Issue:** Expected tasks not showing up
+    
+    **Potential Causes:**
+    - Automation rules not configured
+    - Patient in wrong workflow stage
+    - Task template not active
+    
+    **Solution:**
+    - Verify workflow stage is correct
+    - Check automation rules in settings
+    - Manually create tasks if needed
+    - Contact admin to review configuration
+  </Accordion>
+  
+  <Accordion title="Cannot Change Status">
+    **Issue:** Unable to move patient to different stage
+    
+    **Potential Causes:**
+    - Required tasks not completed
+    - Missing mandatory documentation
+    - Insufficient permissions
+    - Workflow locked for audit
+    
+    **Solution:**
+    - Complete all required tasks first
+    - Check documentation requirements
+    - Verify your role permissions
+    - Contact supervisor for override if clinically necessary
+  </Accordion>
+</AccordionGroup>
+
+## Next Steps
+
+<CardGroup cols={2}>
+  <Card
+    title="Master Referrals"
+    icon="share-nodes"
+    href="/customer-onboarding/product-training/referral"
+  >
+    Learn to manage patient referrals effectively
+  </Card>
+  
+  <Card
+    title="Explore Patient Management"
+    icon="users"
+    href="/customer-onboarding/product-training/patients"
+  >
+    Deep dive into patient records and management
+  </Card>
+</CardGroup>

@@ -1,0 +1,709 @@
+---
+title: "Frequently Asked Questions"
+description: "Quick answers to common questions about Cuvris"
+---
+
+## Frequently Asked Questions
+
+Find quick answers to the most common questions about using Cuvris. Can't find what you're looking for? Check our [Troubleshooting Guide](/customer-onboarding/support/troubleshooting) or [Contact Support](/customer-onboarding/support/contact-support).
+
+## Getting Started
+
+<AccordionGroup>
+  <Accordion title="How do I access Cuvris for the first time?">
+    You'll receive a welcome email with:
+    - Your login link (typically https://app.cuvris.ai or your custom URL)
+    - Your username (usually your email address)
+    - Temporary password or activation link
+    
+    Click the activation link and follow the prompts to:
+    1. Create your password
+    2. Set up two-factor authentication
+    3. Complete your profile
+    4. Customize your dashboard
+    
+    See our [Account Setup Guide](/customer-onboarding/getting-started/account-setup) for detailed instructions.
+  </Accordion>
+  
+  <Accordion title="What browsers are supported?">
+    **Fully Supported:**
+    - Google Chrome (version 90+) - **Recommended**
+    - Microsoft Edge (version 90+)
+    - Mozilla Firefox (version 88+)
+    - Safari (version 14+)
+    
+    **Not Supported:**
+    - Internet Explorer (any version)
+    - Browsers more than 2 years old
+    
+    We recommend using the latest version of Google Chrome for the best experience.
+  </Accordion>
+  
+  <Accordion title="Is there a mobile app?">
+    Yes! The Cuvris mobile app is available for both iOS and Android:
+    
+    - **iOS:** Download from the Apple App Store (search "Cuvris Healthcare")
+    - **Android:** Download from Google Play Store (search "Cuvris Healthcare")
+    
+    Features:
+    - View patient records
+    - Send and receive messages
+    - Review lab results
+    - Create and sign visit notes
+    - Remote patient monitoring dashboard
+    - Push notifications
+    - Offline mode for recent data
+  </Accordion>
+  
+  <Accordion title="Do I need special equipment or devices?">
+    **Minimum Requirements:**
+    - Computer with internet connection (5+ Mbps recommended)
+    - Modern web browser (see supported browsers above)
+    - Email address
+    - Optional: Smartphone for mobile app and 2FA
+    
+    **For Remote Patient Monitoring:**
+    - Compatible monitoring devices (we can provide or patient can use their own)
+    - Patient needs smartphone/tablet or we can provide hub device
+    - Internet connection (Wi-Fi or cellular)
+    
+    No special hardware or software installation required for basic use.
+  </Accordion>
+</AccordionGroup>
+
+## Account & Security
+
+<AccordionGroup>
+  <Accordion title="How do I reset my password?">
+    **If you're logged out:**
+    1. Go to the Cuvris login page
+    2. Click "Forgot Password?"
+    3. Enter your email address
+    4. Check your email for reset link (valid for 1 hour)
+    5. Click the link and create a new password
+    
+    **If you're logged in:**
+    1. Go to Settings → My Account → Password & Security
+    2. Click "Change Password"
+    3. Enter current password and new password
+    4. Save changes
+  </Accordion>
+  
+  <Accordion title="What is two-factor authentication and is it required?">
+    **What it is:**
+    Two-factor authentication (2FA) adds an extra layer of security by requiring two forms of verification:
+    1. Your password (something you know)
+    2. A code from your phone/app (something you have)
+    
+    **Is it required?**
+    Yes, for all users accessing patient data (HIPAA compliance requirement).
+    
+    **2FA Options:**
+    - Authenticator app (Google Authenticator, Authy) - **Recommended**
+    - SMS text message
+    - Email
+    
+    Set up in Settings → My Account → Password & Security
+  </Accordion>
+  
+  <Accordion title="Can I access Cuvris from home or remote locations?">
+    Yes! Cuvris is cloud-based and accessible from anywhere with internet connection.
+    
+    **Security Considerations:**
+    - Use secure, password-protected Wi-Fi
+    - Avoid public computers
+    - Always log out when finished
+    - Don't save passwords on shared devices
+    - Use VPN if required by your organization
+    
+    Some organizations restrict access to specific IP addresses or require VPN - check with your IT administrator.
+  </Accordion>
+  
+  <Accordion title="How long until I'm automatically logged out?">
+    **Default Session Timeout:**
+    - 30 minutes of inactivity on desktop
+    - 15 minutes of inactivity on mobile
+    
+    You'll receive a warning 2 minutes before logout.
+    
+    **Your Work is Protected:**
+    - Notes auto-save every 30 seconds
+    - Drafts are preserved
+    - You can resume where you left off after re-login
+    
+    Administrators can adjust timeout settings for their organization.
+  </Accordion>
+</AccordionGroup>
+
+## Patient Management
+
+<AccordionGroup>
+  <Accordion title="How do I add a new patient?">
+    **Quick Patient Registration:**
+    1. Click "+ New Patient" button (usually in top right)
+    2. Or go to Patients → Add New Patient
+    3. Fill in required demographics:
+       - Name
+       - Date of birth
+       - Sex
+       - Contact information
+    4. Add insurance information (if available)
+    5. Click "Save"
+    
+    Patient is now in the system and you can:
+    - Create visit notes
+    - Schedule appointments
+    - Add to care programs
+    - Send messages
+  </Accordion>
+  
+  <Accordion title="Can I import patient data from our old system?">
+    Yes! Data migration is available:
+    
+    **During Implementation:**
+    - Work with your implementation specialist
+    - We can import patient demographics, medical history, medications, etc.
+    - Supported formats: HL7, FHIR, CSV, direct EHR connection
+    
+    **Ongoing:**
+    - EHR integration can sync patient data automatically
+    - Manual import tools available for specific data sets
+    - Contact your account manager or support for assistance
+  </Accordion>
+  
+  <Accordion title="How do I merge duplicate patient records?">
+    **If You Have Permission:**
+    1. Open one of the duplicate patient records
+    2. Click "Actions" → "Merge Patient Record"
+    3. Search for and select the duplicate
+    4. Review both records carefully
+    5. Select which record to keep as primary
+    6. Confirm merge (this cannot be undone)
+    
+    **If You Don't Have Permission:**
+    - Contact your system administrator
+    - They can merge records or grant you permission
+    
+    <Warning>
+      Merging is permanent - verify you're merging correct records!
+    </Warning>
+  </Accordion>
+  
+  <Accordion title="How far back does patient history go?">
+    **In Cuvris:**
+    - All data entered in Cuvris is retained indefinitely
+    - Historical data from imports depends on what was migrated
+    - Typical migration includes last 2-5 years of detailed history
+    
+    **Accessing Older Records:**
+    - Older records may need to be requested from previous systems
+    - Upload scanned documents to patient chart
+    - Document summary of historical information in notes
+    
+    **Data Retention:**
+    - Medical records: Retained per HIPAA requirements (minimum 6 years)
+    - Some data types may be retained longer per state/federal regulations
+  </Accordion>
+</AccordionGroup>
+
+## Clinical Documentation
+
+<AccordionGroup>
+  <Accordion title="How long does it take to complete a visit note?">
+    **Average Times (with practice):**
+    - Simple follow-up: 3-5 minutes
+    - New patient visit: 10-15 minutes
+    - Complex visit: 15-20 minutes
+    
+    **Time-Saving Features:**
+    - Templates reduce documentation time by 40-60%
+    - Voice dictation is 3x faster than typing
+    - Smart auto-complete and macros
+    - Import previous data where appropriate
+    - Mobile app allows documentation during or immediately after visit
+  </Accordion>
+  
+  <Accordion title="Can I use voice dictation for notes?">
+    Yes! Voice dictation is built into the platform:
+    
+    **How to Use:**
+    1. Click the microphone icon in any text field
+    2. Speak naturally
+    3. System transcribes in real-time
+    4. Edit as needed
+    
+    **Voice Commands:**
+    - "New paragraph"
+    - "Period" / "Comma"
+    - "Delete last sentence"
+    - Medical terminology recognized automatically
+    
+    **Works Best For:**
+    - History of present illness
+    - Assessment and plan
+    - Free-text sections
+    
+    **Less Ideal For:**
+    - Structured data (use checkboxes/dropdowns)
+    - Very noisy environments
+  </Accordion>
+  
+  <Accordion title="What if I forget to sign a note?">
+    **Outstanding Notes Are Tracked:**
+    - Dashboard widget shows unsigned notes
+    - Email reminders after 24 hours
+    - Weekly digest of outstanding documentation
+    
+    **To Find and Sign:**
+    1. Go to Visit Notes → Unsigned Notes
+    2. Open the note
+    3. Review and complete any missing sections
+    4. Click "Sign Note"
+    
+    **Best Practice:**
+    - Sign notes within 24 hours while fresh in memory
+    - Set reminders at end of clinic day to review unsigned notes
+    - Use mobile app to sign notes during downtime
+  </Accordion>
+  
+  <Accordion title="Can I modify a note after I've signed it?">
+    You cannot edit a signed note directly (legal medical record), but you can:
+    
+    **Add an Addendum:**
+    1. Open the signed note
+    2. Click "Add Addendum"
+    3. Type additional information
+    4. Addendum is dated/timestamped and clearly marked
+    5. Sign the addendum
+    
+    **When to Use Addendum:**
+    - Late lab results received
+    - Additional patient contact after visit
+    - Clarifications needed
+    - Information you forgot to document
+    
+    Original note remains unchanged for audit trail purposes.
+  </Accordion>
+</AccordionGroup>
+
+## Prescriptions
+
+<AccordionGroup>
+  <Accordion title="How do I electronically prescribe medications?">
+    **E-Prescribing Steps:**
+    1. Open patient chart
+    2. Go to Medications section
+    3. Click "Prescribe"
+    4. Search for medication
+    5. Select strength, form, and quantity
+    6. Write dosage instructions
+    7. Select patient's pharmacy
+    8. Review drug interaction alerts
+    9. Sign and send
+    
+    Prescription is transmitted electronically to pharmacy within minutes.
+    
+    Patient and pharmacy are notified.
+  </Accordion>
+  
+  <Accordion title="Can I prescribe controlled substances electronically?">
+    **Yes, if you're set up for EPCS (Electronic Prescribing of Controlled Substances):**
+    
+    **Requirements:**
+    - DEA number on file
+    - EPCS certification completed
+    - Two-factor authentication enabled
+    - Identity verification
+    
+    **Contact Support to Enable:**
+    - Submit DEA documentation
+    - Complete identity proofing
+    - Acknowledge EPCS policies
+    
+    **State Restrictions:**
+    - Some states have additional requirements
+    - Schedule I substances cannot be prescribed
+    - Some Schedule II may require paper prescription
+  </Accordion>
+  
+  <Accordion title="What if the patient's pharmacy isn't in the system?">
+    **Add a Pharmacy:**
+    1. In the prescribing workflow, click "Find Pharmacy"
+    2. Search by pharmacy name, address, or ZIP code
+    3. Select from national pharmacy database
+    4. Pharmacy is added to patient's profile
+    
+    **If Still Not Found:**
+    - Verify pharmacy name and location
+    - Ensure pharmacy is e-prescribe enabled
+    - Call pharmacy to confirm NCPDP number
+    - Submit request to support to add pharmacy
+    - As last resort, print prescription
+  </Accordion>
+  
+  <Accordion title="How do I handle a drug interaction alert?">
+    **When Alert Appears:**
+    1. **Read Carefully** - Don't dismiss without reviewing
+    2. **Assess Severity:**
+       - Critical (red) - Contraindicated, find alternative
+       - Moderate (yellow) - Use caution, may need monitoring
+       - Minor (blue) - Informational, usually okay to proceed
+    
+    3. **Options:**
+       - Change to different medication
+       - Adjust dose
+       - Add monitoring parameters
+       - Proceed with documentation of clinical justification
+    
+    4. **Document Reasoning:**
+       - If overriding, note why in prescription comments
+       - Explain benefit vs. risk assessment
+       - Document patient counseling
+    
+    <Info>
+      All interaction alerts are logged for compliance and quality review
+    </Info>
+  </Accordion>
+</AccordionGroup>
+
+## Referrals
+
+<AccordionGroup>
+  <Accordion title="How long does it take for a specialist to receive a referral?">
+    **Electronic Referrals:**
+    - Transmitted immediately
+    - Specialist sees it within minutes
+    - They receive email/app notification
+    
+    **Typical Response Times:**
+    - Urgent: Within 24-48 hours
+    - Routine: Within 5-7 business days
+    
+    **You'll Be Notified When:**
+    - Referral is received (delivery confirmation)
+    - Specialist accepts or declines
+    - Appointment is scheduled
+    - Patient is seen
+    - Consultation report is available
+  </Accordion>
+  
+  <Accordion title="Can I see the status of referrals I've sent?">
+    Yes! Track all your referrals:
+    
+    **Referral Dashboard:**
+    1. Go to Referrals → Outgoing
+    2. View status of each referral:
+       - Sent (transmitted)
+       - Received (specialist confirmed receipt)
+       - Accepted (will see patient)
+       - Scheduled (appointment booked)
+       - Seen (consultation completed)
+       - Report Received (feedback provided)
+    
+    **Notifications:**
+    - Set up alerts for status changes
+    - Receive emails or in-app notifications
+    - Flag overdue referrals (no response in expected timeframe)
+    
+    Click any referral for detailed timeline and communication history.
+  </Accordion>
+  
+  <Accordion title="What if the specialist says they never received my referral?">
+    **Troubleshooting Steps:**
+    
+    1. **Check Referral Status:**
+       - Open the referral in Cuvris
+       - Look at status - does it show "Delivered"?
+       - Review transmission log
+    
+    2. **Verify Recipient:**
+       - Confirm correct specialist/practice selected
+       - Check contact information is current
+    
+    3. **Resend:**
+       - Click "Resend Referral" button
+       - Or create new referral to same specialist
+    
+    4. **Alternative Delivery:**
+       - Print referral and fax
+       - Send via direct secure message
+       - Call specialist office with details
+    
+    5. **Report Issue:**
+       - Submit support ticket if persistent problem
+       - We'll investigate transmission logs
+  </Accordion>
+</AccordionGroup>
+
+## Billing & Administration
+
+<AccordionGroup>
+  <Accordion title="Does Cuvris handle billing and claims?">
+    **Billing Features:**
+    - Captures billing codes (E/M, CPT, ICD-10) during documentation
+    - Generates superbills
+    - Tracks time-based billing
+    - Codes for RPM and CCM programs
+    
+    **Claims Submission:**
+    - Depends on your setup:
+      - Direct integration with billing system
+      - Export to practice management software
+      - Integration with clearinghouse
+    
+    - OR use separate billing software
+    
+    Contact your account manager to discuss billing integration options.
+  </Accordion>
+  
+  <Accordion title="How many users can we have?">
+    **Licensing:**
+    - Depends on your subscription plan
+    - Most plans: Unlimited users
+    - Some plans: Per-user pricing
+    
+    **User Types:**
+    - Providers (MD, DO, NP, PA)
+    - Clinical staff (RN, MA, LPN)
+    - Administrative staff
+    - Billing staff
+    - View-only users
+    
+    **Adding Users:**
+    - Administrators can add users anytime
+    - May affect billing depending on plan
+    - Contact your account manager for details
+  </Accordion>
+  
+  <Accordion title="What's included in my subscription?">
+    **Typically Included:**
+    - Core EHR/clinical features
+    - Unlimited patient records
+    - Standard support (business hours)
+    - Regular platform updates
+    - Basic training resources
+    - Mobile app access
+    - Standard security and compliance
+    
+    **May Be Add-Ons:**
+    - Premium support (24/7)
+    - EHR integrations
+    - Remote patient monitoring
+    - Advanced analytics
+    - Custom development
+    - On-site training
+    
+    Review your contract or contact your account manager for your specific inclusions.
+  </Accordion>
+</AccordionGroup>
+
+## Remote Patient Monitoring
+
+<AccordionGroup>
+  <Accordion title="What devices are compatible with Cuvris RPM?">
+    **Supported Device Categories:**
+    - Blood pressure monitors
+    - Weight scales
+    - Pulse oximeters
+    - Glucose meters
+    - Thermometers
+    - Activity trackers/wearables
+    
+    **Connectivity:**
+    - Bluetooth (to patient's phone/tablet)
+    - Cellular (built-in connectivity)
+    - Wi-Fi enabled devices
+    
+    **Popular Brands:**
+    - Withings
+    - iHealth
+    - Omron
+    - Freestyle
+    - And 50+ other manufacturers
+    
+    Contact support for specific device compatibility or to request new device support.
+  </Accordion>
+  
+  <Accordion title="How is remote monitoring reimbursed?">
+    **CPT Codes for RPM:**
+    
+    - **99453:** Device setup and patient education (~$19)
+    - **99454:** Device supply with daily recording/transmission (~$64)
+      - Requires 16+ days of data in 30-day period
+    - **99457:** First 20 minutes of interactive communication (~$51)
+    - **99458:** Each additional 20 minutes (~$41)
+    
+    **Requirements:**
+    - Patient consent obtained
+    - Devices provided or prescribed
+    - Regular data transmission
+    - Interactive communication documented
+    - Time tracking
+    
+    **Billing:**
+    - Cuvris tracks time automatically
+    - Suggests billable codes based on activity
+    - Generates supporting documentation
+    
+    Check with your billing team and payers for specific coverage policies.
+  </Accordion>
+  
+  <Accordion title="How do I know if a patient isn't taking their readings?">
+    **Compliance Monitoring:**
+    
+    **Automatic Alerts:**
+    - Patient hasn't transmitted reading in expected timeframe
+    - Compliance rate drops below threshold
+    - Multiple consecutive missed readings
+    
+    **Monitoring Dashboard:**
+    - Shows last reading timestamp
+    - Compliance percentage (% of expected readings received)
+    - Trend chart shows engagement over time
+    - Color-coded status (green = compliant, yellow = concerning, red = non-compliant)
+    
+    **Intervention Tools:**
+    - Automated reminder messages
+    - Manual outreach to patient
+    - Troubleshooting device issues
+    - Re-education if needed
+  </Accordion>
+</AccordionGroup>
+
+## Technical Questions
+
+<AccordionGroup>
+  <Accordion title="Is my patient data secure?">
+    **Yes. Cuvris employs multiple layers of security:**
+    
+    **Encryption:**
+    - Data encrypted in transit (TLS 1.3)
+    - Data encrypted at rest (AES-256)
+    - End-to-end encryption for messaging
+    
+    **Access Controls:**
+    - Role-based permissions
+    - Two-factor authentication required
+    - Session timeouts
+    - Audit logging of all access
+    
+    **Compliance:**
+    - HIPAA compliant
+    - SOC 2 Type II certified
+    - Regular security audits
+    - Annual penetration testing
+    - Business Associate Agreements in place
+    
+    **Infrastructure:**
+    - Hosted on secure cloud infrastructure
+    - Redundant data centers
+    - Daily backups
+    - Disaster recovery plan
+    
+    See our Security & Compliance documentation for full details.
+  </Accordion>
+  
+  <Accordion title="What happens if my internet goes down?">
+    **Desktop/Browser:**
+    - Cannot access Cuvris without internet
+    - Notes auto-save locally as backup
+    - When connection restores, work syncs automatically
+    - Have backup plan (phone hotspot, backup internet)
+    
+    **Mobile App:**
+    - Limited offline mode available
+    - Can view recently-accessed patient data
+    - Can compose notes (will sync when online)
+    - Cannot perform real-time functions (ordering, prescribing, messaging)
+    
+    **Best Practices:**
+    - Ensure reliable internet connection
+    - Have cellular backup (hotspot)
+    - Mobile app for offline capability
+    - Facility should have backup internet
+  </Accordion>
+  
+  <Accordion title="How often is Cuvris updated?">
+    **Regular Updates:**
+    
+    **Minor Updates:**
+    - Released weekly or bi-weekly
+    - Bug fixes
+    - Small enhancements
+    - No downtime
+    - Automatic (no action needed)
+    
+    **Major Releases:**
+    - Quarterly (approximately)
+    - New features
+    - Significant improvements
+    - Scheduled during low-usage times
+    - Advance notice provided
+    - Training materials provided
+    
+    **Emergency Patches:**
+    - As needed for security or critical bugs
+    - Deployed quickly
+    - Minimal disruption
+    
+    **Release Notes:**
+    - Available for all updates
+    - Accessible in Help → What's New
+    - Email notification for major releases
+  </Accordion>
+  
+  <Accordion title="Can I integrate Cuvris with our existing EHR?">
+    **Yes, integration options available:**
+    
+    **Common Integrations:**
+    - Epic
+    - Cerner
+    - Athenahealth
+    - eClinicalWorks
+    - AllScripts
+    - And many others
+    
+    **Integration Types:**
+    - **Bi-directional:** Data flows both ways
+    - **One-way:** Import from EHR to Cuvris or vice versa
+    - **Real-time:** Synchronizes continuously
+    - **Scheduled:** Syncs on schedule (hourly, daily, etc.)
+    
+    **Data Synchronized:**
+    - Patient demographics
+    - Medications
+    - Allergies
+    - Lab results
+    - Diagnoses
+    - Visit history
+    - (Configurable based on needs)
+    
+    **Setup:**
+    - Contact your account manager or support
+    - Technical discovery and planning
+    - Configuration and testing
+    - Go-live and monitoring
+    
+    Integration setup typically takes 4-12 weeks depending on complexity.
+  </Accordion>
+</AccordionGroup>
+
+## Still Have Questions?
+
+<CardGroup cols={3}>
+  <Card title="Contact Support" icon="headset" href="/customer-onboarding/support/contact-support">
+    Get personalized help from our support team
+  </Card>
+  
+  <Card title="Troubleshooting" icon="wrench" href="/customer-onboarding/support/troubleshooting">
+    Find solutions to common technical issues
+  </Card>
+  
+  <Card title="Training Resources" icon="graduation-cap">
+    Access video tutorials and training materials
+  </Card>
+</CardGroup>
+
+<Tip>
+  Can't find your answer? Use the search function at the top of this knowledge base, or contact our support team. We're here to help!
+</Tip>

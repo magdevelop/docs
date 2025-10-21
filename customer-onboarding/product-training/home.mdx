@@ -1,0 +1,605 @@
+---
+title: "Home Dashboard"
+description: "Navigate and customize your Cuvris home dashboard for maximum productivity"
+---
+
+## Home Dashboard Overview
+
+Your home dashboard is the central hub of your Cuvris experience. It provides a comprehensive overview of your day, quick access to critical information, and shortcuts to your most important tasks.
+
+## Dashboard Layout
+
+<img src="/images/dashboard-overview.png" alt="Cuvris Dashboard" />
+
+### Main Components
+
+<CardGroup cols={2}>
+  <Card title="Navigation Bar" icon="bars">
+    Quick access to all platform features
+    - Home
+    - Workflow
+    - Referrals
+    - Inbox
+    - Patients
+    - Visit Notes
+    - Monitoring
+    - Settings
+  </Card>
+  
+  <Card title="Quick Actions" icon="bolt">
+    Fast shortcuts for common tasks
+    - New patient registration
+    - Create visit note
+    - Send referral
+    - Search patients
+  </Card>
+  
+  <Card title="Widget Panel" icon="grid">
+    Customizable information cards
+    - Today's schedule
+    - Pending tasks
+    - Recent activity
+    - Key metrics
+  </Card>
+  
+  <Card title="Notification Center" icon="bell">
+    Real-time alerts and updates
+    - Unread messages
+    - Critical alerts
+    - System notifications
+  </Card>
+</CardGroup>
+
+## Key Dashboard Widgets
+
+### Today's Overview
+
+<Tabs>
+  <Tab title="Schedule">
+    **Today's Appointments**
+    
+    View your daily schedule at a glance:
+    - Upcoming appointments with patient names
+    - Appointment times and durations
+    - Visit types and locations
+    - Quick links to patient charts
+    - Color-coded by appointment type
+    
+    <Tip>
+      Click any appointment to view patient details or start documentation
+    </Tip>
+  </Tab>
+  
+  <Tab title="Tasks">
+    **Action Items**
+    
+    Your to-do list for the day:
+    - Outstanding visit notes to complete
+    - Lab results to review
+    - Referrals requiring action
+    - Messages needing response
+    - Prescriptions to renew
+    
+    **Priority Indicators:**
+    - 🔴 Urgent (due today)
+    - 🟡 Important (due this week)
+    - 🟢 Routine (due this month)
+  </Tab>
+  
+  <Tab title="Alerts">
+    **Critical Notifications**
+    
+    Important items requiring immediate attention:
+    - Critical lab values
+    - Deteriorating patient vitals
+    - Emergency alerts
+    - Failed medication deliveries
+    - High-priority messages
+    
+    <Warning>
+      Critical alerts appear as banner notifications and remain visible until acknowledged
+    </Warning>
+  </Tab>
+</Tabs>
+
+### Patient Census
+
+View your current patient load:
+
+<AccordionGroup>
+  <Accordion title="Active Patients">
+    **Patients Under Your Care**
+    - Total active patients
+    - New patients this week
+    - Upcoming appointments
+    - Patients due for follow-up
+    
+    Click to filter by department, condition, or status
+  </Accordion>
+  
+  <Accordion title="Inpatients" defaultOpen>
+    **Currently Hospitalized**
+    - Patient name and location (room/bed)
+    - Admission date and diagnosis
+    - Attending physician
+    - Current status and acuity level
+    - Estimated discharge date
+    
+    Color-coded by acuity: Red (Critical), Yellow (Moderate), Green (Stable)
+  </Accordion>
+  
+  <Accordion title="Remote Monitoring">
+    **Patients on Home Monitoring**
+    - Total monitored patients
+    - Recent vital sign readings
+    - Out-of-range values (flagged)
+    - Battery/device status
+    - Last check-in time
+  </Accordion>
+</AccordionGroup>
+
+### Referral Queue
+
+<Card title="Referral Management" icon="share-nodes">
+  **Incoming & Outgoing Referrals**
+  
+  - **Pending Review** (5) - New referrals awaiting your assessment
+  - **Action Required** (3) - Referrals needing scheduling or additional info
+  - **In Progress** (12) - Active referral consultations
+  - **Recently Completed** (7) - Closed referrals from past 7 days
+  
+  Click any category to view detailed list and take action
+</Card>
+
+### Inbox Summary
+
+<Tabs>
+  <Tab title="Messages">
+    **Unread Messages**: 8
+    
+    - Patient messages: 3
+    - Care team communications: 4
+    - System notifications: 1
+    
+    View messages by:
+    - Priority level
+    - Sender
+    - Date received
+    - Category (clinical, administrative, personal)
+  </Tab>
+  
+  <Tab title="Quick Filters">
+    **Smart Folders**
+    
+    - 📬 All messages
+    - 🔴 High priority
+    - 👤 From patients
+    - 👥 From care team
+    - 📋 Lab results
+    - 📅 Appointment related
+    - ⭐ Starred/flagged
+  </Tab>
+</Tabs>
+
+### Performance Metrics
+
+<CardGroup cols={3}>
+  <Card title="Documentation" icon="file-medical">
+    **Completion Rate**: 95%
+    - Notes completed on time
+    - Average completion time: 4.2 min
+    - Outstanding notes: 2
+  </Card>
+  
+  <Card title="Patient Satisfaction" icon="face-smile">
+    **Average Score**: 4.7/5.0
+    - Based on last 30 days
+    - Total responses: 45
+    - Trending up ↗
+  </Card>
+  
+  <Card title="Response Time" icon="clock">
+    **Avg Response**: 2.3 hours
+    - To patient messages
+    - To referrals: 1.5 hours
+    - Target: < 4 hours ✓
+  </Card>
+</CardGroup>
+
+## Customizing Your Dashboard
+
+### Widget Management
+
+<Steps>
+  <Step title="Add Widgets">
+    Click **+ Add Widget** in the top right corner
+    
+    Available widgets:
+    - Today's Schedule
+    - Task List
+    - Patient Census
+    - Referral Queue
+    - Inbox Summary
+    - Recent Activity
+    - Performance Metrics
+    - Department Stats
+    - Quality Measures
+    - Calendar View
+    - Custom Reports
+  </Step>
+  
+  <Step title="Arrange Layout">
+    - Drag widgets to reposition
+    - Resize by dragging corners
+    - Create columns (1, 2, or 3-column layout)
+    - Adjust widget heights
+  </Step>
+  
+  <Step title="Configure Widgets">
+    Click ⚙️ on any widget to configure:
+    - Data range (today, week, month)
+    - Filters (department, patient type)
+    - Sort order
+    - Display density
+    - Color themes
+  </Step>
+  
+  <Step title="Save Layouts">
+    - Save current layout as default
+    - Create multiple layouts (Morning Rounds, Clinic Day, On-Call)
+    - Switch between layouts quickly
+    - Export/import configurations
+  </Step>
+</Steps>
+
+### Dashboard Presets
+
+<Tabs>
+  <Tab title="Clinical View">
+    **For Direct Patient Care**
+    
+    Optimized for clinicians:
+    - Large schedule widget
+    - Patient census
+    - Critical alerts
+    - Outstanding notes
+    - Lab results pending review
+  </Tab>
+  
+  <Tab title="Administrative View">
+    **For Practice Management**
+    
+    Focus on operations:
+    - Referral queue
+    - Inbox summary
+    - Department statistics
+    - Productivity metrics
+    - Billing snapshots
+  </Tab>
+  
+  <Tab title="Monitoring View">
+    **For Remote Patient Monitoring**
+    
+    Specialized for RPM:
+    - All monitored patients
+    - Recent vital signs
+    - Out-of-range alerts
+    - Device status
+    - Trend charts
+  </Tab>
+  
+  <Tab title="Leadership View">
+    **For Department Heads**
+    
+    High-level overview:
+    - Team performance
+    - Quality metrics
+    - Patient satisfaction
+    - Resource utilization
+    - Compliance indicators
+  </Tab>
+</Tabs>
+
+## Quick Actions
+
+### Frequently Used Actions
+
+Access common tasks with one click from the quick actions menu (⚡ icon):
+
+<AccordionGroup>
+  <Accordion title="Patient Actions">
+    - Register new patient
+    - Search patients
+    - View recent patients
+    - Schedule appointment
+    - Send patient message
+  </Accordion>
+  
+  <Accordion title="Clinical Actions">
+    - Create visit note
+    - Order lab tests
+    - Prescribe medication
+    - Request imaging
+    - Update care plan
+  </Accordion>
+  
+  <Accordion title="Communication">
+    - Send referral
+    - Message care team
+    - Page on-call physician
+    - Schedule consultation
+  </Accordion>
+  
+  <Accordion title="Reports">
+    - Generate patient report
+    - Export data
+    - View analytics
+    - Quality measures
+  </Accordion>
+</AccordionGroup>
+
+### Customizing Quick Actions
+
+<Info>
+  Personalize your quick actions menu to include your most frequent tasks
+</Info>
+
+1. Click ⚙️ next to Quick Actions
+2. Select from available actions library
+3. Drag to reorder by frequency of use
+4. Pin up to 10 actions for instant access
+5. Save configuration
+
+## Navigation Tips
+
+### Keyboard Navigation
+
+Power users can navigate the dashboard quickly:
+
+| Shortcut | Action |
+|----------|--------|
+| `H` | Return to Home |
+| `G` then `S` | Go to Schedule |
+| `G` then `I` | Go to Inbox |
+| `G` then `P` | Go to Patients |
+| `Cmd/Ctrl + K` | Global search |
+| `N` | New quick action |
+| `?` | Show all shortcuts |
+
+### Breadcrumb Navigation
+
+<Tip>
+  Use breadcrumbs at the top of the page to navigate back through your path:
+  
+  Home > Patients > John Doe > Visit Notes > New Note
+  
+  Click any breadcrumb to jump back to that level
+</Tip>
+
+### Search Functionality
+
+<Tabs>
+  <Tab title="Quick Search">
+    **Global Search** (`Cmd/Ctrl + K`)
+    
+    Search across:
+    - Patients (by name, DOB, MRN)
+    - Referrals
+    - Messages
+    - Visit notes
+    - Appointments
+    
+    Results appear instantly as you type
+  </Tab>
+  
+  <Tab title="Advanced Search">
+    **Filtered Search**
+    
+    Use advanced filters:
+    - Date ranges
+    - Multiple criteria
+    - Boolean operators
+    - Wildcards
+    - Saved search queries
+    
+    Access via Search icon → Advanced
+  </Tab>
+</Tabs>
+
+## Notifications & Alerts
+
+### Notification Center
+
+Click the 🔔 bell icon to view all notifications:
+
+<Card title="Notification Types" icon="list">
+  **Clinical Notifications**
+  - Critical lab values
+  - Vital sign alerts
+  - Medication interactions
+  - Abnormal test results
+  
+  **Operational Notifications**
+  - New referrals
+  - Appointment reminders
+  - Task deadlines
+  - Team messages
+  
+  **System Notifications**
+  - Platform updates
+  - Scheduled maintenance
+  - Feature announcements
+</Card>
+
+### Alert Management
+
+<Steps>
+  <Step title="View Alerts">
+    Alerts appear as badges on the notification icon
+    - Red badge: Critical (requires immediate action)
+    - Yellow badge: Important (requires attention)
+    - Blue badge: Informational
+  </Step>
+  
+  <Step title="Respond to Alerts">
+    Click an alert to:
+    - View details
+    - Take action
+    - Acknowledge and dismiss
+    - Snooze for later
+    - Forward to colleague
+  </Step>
+  
+  <Step title="Manage Alert History">
+    - View past 30 days of alerts
+    - Filter by type and priority
+    - Export alert log
+    - Set up alert routing rules
+  </Step>
+</Steps>
+
+## Dashboard Themes
+
+### Visual Customization
+
+<CardGroup cols={2}>
+  <Card title="Light Theme" icon="sun">
+    **Traditional Interface**
+    - Bright, clean design
+    - Best for well-lit environments
+    - Standard color palette
+    - High contrast text
+  </Card>
+  
+  <Card title="Dark Theme" icon="moon">
+    **Night Mode**
+    - Reduced eye strain
+    - Ideal for night shifts
+    - OLED-friendly
+    - Preserves night vision
+  </Card>
+  
+  <Card title="High Contrast" icon="circle-half-stroke">
+    **Accessibility Mode**
+    - Enhanced visibility
+    - WCAG AAA compliant
+    - Optimized for visual impairments
+    - Color-blind friendly
+  </Card>
+  
+  <Card title="Custom Theme" icon="palette">
+    **Personalized**
+    - Choose your colors
+    - Adjust contrast
+    - Set widget backgrounds
+    - Save custom themes
+  </Card>
+</CardGroup>
+
+## Recent Activity Feed
+
+Track recent actions across the platform:
+
+<Accordion title="Activity Timeline">
+  **Last 24 Hours**
+  
+  - 3:45 PM - Visit note completed for John Smith
+  - 2:30 PM - Referral sent to Cardiology
+  - 1:15 PM - Lab results reviewed (5 patients)
+  - 11:30 AM - Patient message responded to
+  - 10:00 AM - Morning rounds documented
+  - 9:15 AM - Care plan updated for Jane Doe
+  
+  Filter by:
+  - Time range
+  - Activity type
+  - Patient
+  - Department
+</Accordion>
+
+## Mobile Dashboard
+
+### Mobile Experience
+
+The dashboard automatically optimizes for mobile devices:
+
+<Info>
+  Key differences on mobile:
+  - Single-column layout
+  - Swipeable widgets
+  - Bottom navigation bar
+  - Simplified quick actions
+  - Tap-to-expand cards
+</Info>
+
+**Mobile-Specific Features:**
+- Pull-to-refresh
+- Offline mode indicators
+- Quick patient lookup via camera (scan QR code)
+- Voice search
+- Haptic feedback for critical alerts
+
+## Dashboard Best Practices
+
+<Card title="Optimization Tips" icon="lightbulb">
+  **Maximize Your Dashboard Efficiency**
+  
+  1. **Prioritize Widgets** - Put most critical info at the top
+  2. **Use Color Coding** - Quickly identify priority items
+  3. **Set Realistic Filters** - Don't overwhelm yourself with data
+  4. **Regular Updates** - Refresh to see real-time changes
+  5. **Clean Up Daily** - Acknowledge completed tasks
+  6. **Customize Per Role** - Different layouts for different days
+  7. **Leverage Quick Actions** - Reduce clicks for common tasks
+  8. **Enable Smart Notifications** - Stay informed without overload
+</Card>
+
+## Troubleshooting
+
+### Common Issues
+
+<AccordionGroup>
+  <Accordion title="Widgets Not Loading">
+    **Solution:**
+    - Refresh the page (F5 or Cmd+R)
+    - Check internet connection
+    - Clear browser cache
+    - Try a different browser
+    - Contact support if issue persists
+  </Accordion>
+  
+  <Accordion title="Data Not Updating">
+    **Solution:**
+    - Click the refresh icon on the widget
+    - Check last update timestamp
+    - Verify data source is active
+    - Check filter settings (may be excluding recent data)
+  </Accordion>
+  
+  <Accordion title="Dashboard Layout Reset">
+    **Solution:**
+    - Go to Settings → Dashboard → Restore Layout
+    - Or load a saved layout preset
+    - Re-import configuration if you have backup
+  </Accordion>
+</AccordionGroup>
+
+## Next Steps
+
+<CardGroup cols={2}>
+  <Card
+    title="Learn About Workflow"
+    icon="diagram-project"
+    href="/customer-onboarding/product-training/workflow"
+  >
+    Understand patient workflow management
+  </Card>
+  
+  <Card
+    title="Explore Inbox"
+    icon="inbox"
+    href="/customer-onboarding/product-training/inbox"
+  >
+    Master messaging and communications
+  </Card>
+</CardGroup>

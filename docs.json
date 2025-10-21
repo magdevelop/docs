@@ -1,15 +1,55 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Mint Starter Kit",
+  "name": "Cuvris Documentation",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#0066CC",
+    "light": "#3399FF",
+    "dark": "#003366"
   },
   "favicon": "/favicon.svg",
   "navigation": {
     "tabs": [
+      {
+        "tab": "Customer Onboarding",
+        "groups": [
+          {
+            "group": "Welcome & Overview",
+            "pages": [
+              "customer-onboarding/welcome"
+            ]
+          },
+          {
+            "group": "Getting Started",
+            "pages": [
+              "customer-onboarding/getting-started/account-setup",
+              "customer-onboarding/getting-started/access-permissions",
+              "customer-onboarding/getting-started/initial-configuration"
+            ]
+          },
+          {
+            "group": "Product Training",
+            "pages": [
+              "customer-onboarding/product-training/home",
+              "customer-onboarding/product-training/workflow",
+              "customer-onboarding/product-training/referral",
+              "customer-onboarding/product-training/inbox",
+              "customer-onboarding/product-training/patients",
+              "customer-onboarding/product-training/visit-notes",
+              "customer-onboarding/product-training/monitoring",
+              "customer-onboarding/product-training/settings"
+            ]
+          },
+          {
+            "group": "Support & Resources",
+            "pages": [
+              "customer-onboarding/support/troubleshooting",
+              "customer-onboarding/support/contact-support",
+              "customer-onboarding/support/faq"
+            ]
+          }
+        ]
+      },
       {
         "tab": "Guides",
         "groups": [
@@ -71,14 +111,19 @@
     "global": {
       "anchors": [
         {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
+          "anchor": "Customer Portal",
+          "href": "https://app.cuvris.ai",
+          "icon": "house"
         },
         {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
+          "anchor": "Contact Support",
+          "href": "/customer-onboarding/support/contact-support",
+          "icon": "headset"
+        },
+        {
+          "anchor": "Status Page",
+          "href": "https://status.cuvris.ai",
+          "icon": "signal"
         }
       ]
     }
@@ -91,13 +136,13 @@
     "links": [
       {
         "label": "Support",
-        "href": "mailto:hi@mintlify.com"
+        "href": "mailto:support@cuvris.ai"
       }
     ],
     "primary": {
       "type": "button",
       "label": "Dashboard",
-      "href": "https://dashboard.mintlify.com"
+      "href": "https://app.cuvris.ai"
     }
   },
   "contextual": {
@@ -114,9 +159,8 @@
   },
   "footer": {
     "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
+      "x": "https://x.com/cuvris",
+      "linkedin": "https://linkedin.com/company/cuvris"
     }
   }
 }

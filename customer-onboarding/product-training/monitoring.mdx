@@ -1,0 +1,721 @@
+---
+title: "Remote Patient Monitoring"
+description: "Track patient vitals and health data remotely for proactive care"
+---
+
+## Remote Patient Monitoring Overview
+
+Remote Patient Monitoring (RPM) in Cuvris enables continuous tracking of patient vital signs and health metrics outside traditional clinical settings. Monitor patients at home, intervene proactively, and improve outcomes for chronic conditions.
+
+## What is Remote Patient Monitoring?
+
+<Card title="RPM Defined" icon="heart-pulse">
+  **Continuous Health Tracking**
+  
+  Remote Patient Monitoring uses connected medical devices to:
+  - Measure patient vitals at home
+  - Transmit data to healthcare providers automatically
+  - Alert providers to concerning changes
+  - Enable early intervention
+  - Reduce hospital readmissions
+  - Improve chronic disease management
+  
+  Common applications:
+  - Heart failure patients (daily weights, BP)
+  - Diabetics (glucose monitoring)
+  - COPD patients (pulse ox, symptoms)
+  - Post-operative patients (wound healing, vitals)
+  - Hypertension management
+</Card>
+
+## Accessing the Monitoring Dashboard
+
+Navigate to **Monitoring** from main menu to view your monitoring dashboard.
+
+### Dashboard Views
+
+<Tabs>
+  <Tab title="Active Patients">
+    **All Monitored Patients**
+    
+    Overview of patients enrolled in RPM:
+    - Total patient count
+    - Active monitoring programs
+    - Compliance rates
+    - Recent readings summary
+    - Alert counts
+    
+    **Patient List Shows:**
+    - Patient name and photo
+    - Monitoring program (CHF, Diabetes, etc.)
+    - Last reading date/time
+    - Trend indicators (⬆️ improving, ➡️ stable, ⬇️ worsening)
+    - Alert status
+    - Device battery level
+  </Tab>
+  
+  <Tab title="Alerts & Warnings">
+    **Patients Requiring Attention**
+    
+    Prioritized list of concerning readings:
+    
+    **🔴 Critical Alerts:**
+    - Values requiring immediate action
+    - Severe out-of-range measurements
+    - Missed critical readings
+    - Device failures
+    
+    **🟡 Warnings:**
+    - Trending in wrong direction
+    - Approaching threshold values
+    - Decreased compliance
+    - Low device battery
+    
+    **🟢 Information:**
+    - Routine updates
+    - Program milestones reached
+    - Compliance improvements
+  </Tab>
+  
+  <Tab title="Compliance">
+    **Patient Engagement Tracking**
+    
+    Monitor patient adherence to monitoring:
+    - % of expected readings received
+    - Consecutive days active
+    - Missed reading patterns
+    - Engagement trends
+    
+    Identify patients needing:
+    - Reminder calls
+    - Re-education
+    - Equipment troubleshooting
+    - Program adjustment
+  </Tab>
+  
+  <Tab title="Analytics">
+    **Program Performance**
+    
+    Aggregate metrics:
+    - Total patients enrolled
+    - Average compliance rate
+    - Alert response times
+    - Hospital readmission rates
+    - Program ROI
+    - Quality measures met
+    
+    Filter by:
+    - Time period
+    - Program type
+    - Provider
+    - Patient population
+  </Tab>
+</Tabs>
+
+## Enrolling Patients in Monitoring
+
+### Patient Enrollment Process
+
+<Steps>
+  <Step title="Identify Appropriate Patient">
+    **Determine RPM Candidacy:**
+    
+    Ideal candidates:
+    - Chronic disease requiring regular monitoring
+    - Post-hospital discharge (esp. readmission risk)
+    - Multiple comorbidities
+    - Medication titration needs
+    - Lives independently with support
+    
+    Must have:
+    - Smartphone or tablet (or can provide hub device)
+    - Reliable internet or cellular connection
+    - Able to use devices or has caregiver assistance
+    - Insurance coverage for RPM
+  </Step>
+  
+  <Step title="Select Monitoring Program">
+    **Choose Program Type:**
+    
+    - **Heart Failure Program** - Daily weight, BP, symptoms
+    - **Diabetes Management** - Glucose readings, diet log
+    - **Hypertension Program** - BP monitoring, medication adherence
+    - **COPD Monitoring** - Pulse ox, symptoms, rescue inhaler use
+    - **Post-Surgical** - Wound checks, vitals, pain levels
+    - **General Wellness** - Multiple vitals, activity tracking
+    - **Custom Program** - Build your own monitoring protocol
+  </Step>
+  
+  <Step title="Configure Monitoring Parameters">
+    **Set Thresholds and Schedule:**
+    
+    For each vital sign:
+    - **Normal range** (Green zone)
+    - **Warning range** (Yellow zone → notification)
+    - **Critical range** (Red zone → alert)
+    
+    **Reading Frequency:**
+    - Daily, Twice daily, Three times daily
+    - Weekly measurements
+    - As-needed symptom reporting
+    
+    **Alert Routing:**
+    - Who gets notified for warnings
+    - Escalation for critical alerts
+    - Backup contacts
+  </Step>
+  
+  <Step title="Assign Devices">
+    **Select Monitoring Devices:**
+    
+    Common devices:
+    - Blood pressure cuff (Bluetooth-enabled)
+    - Weight scale (digital, connected)
+    - Pulse oximeter
+    - Glucose meter
+    - Thermometer
+    - Activity tracker
+    
+    Options:
+    - Patient uses their own device (compatible brands)
+    - Ship device from equipment inventory
+    - Patient picks up from clinic
+  </Step>
+  
+  <Step title="Patient Education">
+    **Training and Onboarding:**
+    
+    Provide patient with:
+    - Device setup instructions
+    - Mobile app download link
+    - Tutorial videos
+    - Demonstration of proper measurement technique
+    - Troubleshooting guide
+    - Contact information for support
+    
+    Document education in patient chart
+  </Step>
+  
+  <Step title="Obtain Consent">
+    **Required Documentation:**
+    
+    - Informed consent for RPM
+    - Privacy acknowledgment
+    - Equipment agreement
+    - Financial responsibility (copay info)
+    
+    Store signed consent in patient documents
+  </Step>
+  
+  <Step title="Activate Monitoring">
+    **Start Program:**
+    
+    - Verify device pairing
+    - Confirm first readings received
+    - Set start date
+    - Schedule initial check-in call (3-5 days)
+    - Add to monitoring dashboard
+    
+    Patient receives welcome message with instructions
+  </Step>
+</Steps>
+
+## Monitoring Patient Data
+
+### Viewing Patient Readings
+
+<Tabs>
+  <Tab title="Patient Dashboard">
+    **Individual Patient View**
+    
+    Click any patient from monitoring list to see:
+    
+    **Latest Readings Panel:**
+    - Most recent vital signs
+    - Timestamp of reading
+    - Color-coded by status (Green/Yellow/Red)
+    - Comparison to previous reading (↑↓➡️)
+    
+    **Trend Graphs:**
+    - Line graphs for each vital over time
+    - Threshold lines showing normal range
+    - Out-of-range readings highlighted
+    - Adjustable time range (7 days, 30 days, 90 days, all)
+    - Zoom and pan functionality
+    
+    **Reading History Table:**
+    - All readings chronologically
+    - Filter by vital sign type
+    - Sort by date, value, or status
+    - Export to CSV
+    - Print reports
+  </Tab>
+  
+  <Tab title="Vital Sign Details">
+    **Deep Dive into Specific Vitals**
+    
+    For each monitored parameter:
+    
+    **Blood Pressure:**
+    - Systolic and diastolic values
+    - Pulse during reading
+    - Reading conditions (sitting, standing)
+    - Time of day patterns
+    - Medication correlation
+    
+    **Weight:**
+    - Current weight
+    - Change from yesterday
+    - Weekly trend
+    - Fluid retention alerts
+    - BMI tracking
+    
+    **Blood Glucose:**
+    - Current reading
+    - Fasting vs. post-prandial
+    - HbA1c correlation
+    - Hypoglycemia events
+    - Time in range percentage
+    
+    **Oxygen Saturation:**
+    - SpO2 percentage
+    - Heart rate
+    - Exertion level
+    - Need for supplemental O2
+    
+    **Symptoms:**
+    - Patient-reported symptoms
+    - Severity scores
+    - Frequency patterns
+    - Triggers identified
+  </Tab>
+  
+  <Tab title="Comparative Analysis">
+    **Multi-Vital Correlation**
+    
+    View multiple vitals together:
+    - Overlay graphs (e.g., weight + BP)
+    - Identify correlations
+    - Medication impact analysis
+    - Lifestyle factor connections
+    
+    **Example Insights:**
+    - Weight gain preceding BP elevation
+    - Glucose variability with activity levels
+    - Symptom patterns with vital changes
+  </Tab>
+</Tabs>
+
+### Responding to Alerts
+
+<AccordionGroup>
+  <Accordion title="Critical Alerts" defaultOpen>
+    **Immediate Action Required**
+    
+    When critical alert received:
+    
+    1. **Review Reading:**
+       - Verify value accuracy
+       - Check for potential device error
+       - Review recent trend
+       - Consider clinical context
+    
+    2. **Contact Patient:**
+       - Call patient immediately
+       - Assess current symptoms
+       - Determine if ED visit needed
+       - Provide instructions
+       - Document conversation
+    
+    3. **Take Clinical Action:**
+       - Adjust medications if appropriate
+       - Order additional testing
+       - Schedule urgent clinic visit
+       - Arrange home health visit
+       - Admit to hospital if necessary
+    
+    4. **Acknowledge Alert:**
+       - Mark alert as reviewed
+       - Document actions taken
+       - Set follow-up reminder if needed
+       - Update care team
+    
+    <Warning>
+      Never ignore critical alerts - same-day response required
+    </Warning>
+  </Accordion>
+  
+  <Accordion title="Warning Alerts">
+    **Trending Issues**
+    
+    For warning-level alerts:
+    
+    1. **Assess Trend:**
+       - Is this a one-time anomaly?
+       - Consistent pattern emerging?
+       - Worsening over days?
+    
+    2. **Patient Outreach:**
+       - May not require immediate call
+       - Secure message to patient
+       - Request additional readings
+       - Schedule nurse callback
+    
+    3. **Intervention Options:**
+       - Medication adjustment
+       - Lifestyle counseling
+       - Closer monitoring temporarily
+       - Clinic appointment scheduling
+    
+    4. **Documentation:**
+       - Note in patient chart
+       - Update care plan
+       - Adjust monitoring thresholds if needed
+  </Accordion>
+  
+  <Accordion title="Low Compliance Alerts">
+    **Missed Readings**
+    
+    When patient not taking readings:
+    
+    1. **Identify Pattern:**
+       - Occasional miss vs. consistent non-compliance
+       - Recent change in behavior
+       - Technical issues vs. engagement
+    
+    2. **Outreach:**
+       - Call to check in
+       - Troubleshoot device issues
+       - Reinforce importance
+       - Address barriers
+    
+    3. **Re-Education:**
+       - Review proper technique
+       - Simplify schedule if overwhelming
+       - Enlist caregiver support
+       - Consider program modification
+    
+    4. **Escalation if Needed:**
+       - If continued non-compliance, consider:
+         - Home health visit
+         - Program discontinuation discussion
+         - Alternative monitoring approach
+  </Accordion>
+</AccordionGroup>
+
+## Managing Monitoring Programs
+
+### Program Configuration
+
+<Tabs>
+  <Tab title="Edit Thresholds">
+    **Adjust Alert Parameters**
+    
+    Modify thresholds for individual patients:
+    - Tighten ranges as patient stabilizes
+    - Loosen temporarily during titration
+    - Account for patient baseline
+    - Seasonal adjustments
+    
+    Changes take effect immediately
+    Historical data unaffected
+  </Tab>
+  
+  <Tab title="Change Frequency">
+    **Modify Reading Schedule**
+    
+    Adjust how often readings are required:
+    - Increase frequency if worsening
+    - Decrease as patient stabilizes
+    - Temporary intensification (post-hospitalization)
+    - Step-down protocols
+    
+    Patient notified of schedule changes
+  </Tab>
+  
+  <Tab title="Add/Remove Vitals">
+    **Customize Monitoring**
+    
+    Add new measurements:
+    - Patient condition evolves
+    - New diagnosis
+    - Additional monitoring needed
+    
+    Remove vitals:
+    - No longer clinically necessary
+    - Causing patient burden
+    - Moving to PRN basis
+  </Tab>
+  
+  <Tab title="Device Management">
+    **Equipment Updates**
+    
+    - Replace malfunctioning devices
+    - Upgrade to newer models
+    - Add backup devices
+    - Unpair lost/stolen devices
+    - Troubleshoot connectivity issues
+  </Tab>
+</Tabs>
+
+### Patient Program Updates
+
+<Card title="Monitoring Lifecycle" icon="rotate">
+  **Program Stages:**
+  
+  1. **Enrollment** - Patient onboarded, devices assigned
+  2. **Intensive** - Frequent monitoring (daily or multiple times daily)
+  3. **Maintenance** - Stable readings, less frequent monitoring
+  4. **Graduation** - Patient no longer needs RPM
+  5. **Pause** - Temporary hold (hospitalization, travel)
+  6. **Discontinuation** - Program ended
+  
+  Patients should progress through stages as condition improves
+</Card>
+
+## Communication with Monitored Patients
+
+### Patient Engagement
+
+<Tabs>
+  <Tab title="Automated Messages">
+    **System-Generated Communications**
+    
+    Automatic messages sent for:
+    - Reading reminders (if reading not taken by expected time)
+    - Positive reinforcement (good compliance)
+    - Threshold breach acknowledgment
+    - Device battery low
+    - Milestone celebrations (30 days of monitoring!)
+    - Educational tips
+    
+    Customizable message content and timing
+  </Tab>
+  
+  <Tab title="Provider Messages">
+    **Direct Communication**
+    
+    Message patients from monitoring dashboard:
+    - Acknowledge good readings
+    - Provide guidance on concerning trends
+    - Answer patient questions about readings
+    - Medication adjustment instructions
+    - Appointment scheduling
+    
+    Messages linked to monitoring context
+  </Tab>
+  
+  <Tab title="Video Check-Ins">
+    **Virtual Visits**
+    
+    Schedule video calls directly from monitoring dashboard:
+    - Monthly monitoring check-ins (billable)
+    - Review trends together
+    - Medication management
+    - Patient education
+    - Address concerns
+    
+    Satisfies CPT 99457/99458 requirements
+  </Tab>
+</Tabs>
+
+### Coaching & Education
+
+<AccordionGroup>
+  <Accordion title="Self-Management Support">
+    Empower patients:
+    - Share educational materials
+    - Video tutorials on device use
+    - Lifestyle modification resources
+    - Symptom management guides
+    - When to seek emergency care
+  </Accordion>
+  
+  <Accordion title="Goal Setting">
+    Collaborative goals:
+    - Target BP range
+    - Weight loss goals
+    - Glucose control targets
+    - Activity milestones
+    - Medication adherence
+    
+    Track progress toward goals in dashboard
+  </Accordion>
+  
+  <Accordion title="Behavioral Coaching">
+    Support behavior change:
+    - Motivational messaging
+    - Celebrate successes
+    - Problem-solve barriers
+    - Connect to resources (dietitian, exercise programs)
+  </Accordion>
+</AccordionGroup>
+
+## Billing & Compliance
+
+### RPM Billing Codes
+
+<Info>
+  Remote Patient Monitoring is reimbursable under specific CPT codes
+</Info>
+
+**CPT Codes:**
+
+| Code | Description | Requirements | Reimbursement |
+|------|-------------|--------------|---------------|
+| **99453** | Initial device setup/patient education | One-time per episode | ~$19 |
+| **99454** | Device supply with daily recording/transmission | 16+ days of data in 30-day period | ~$64 |
+| **99457** | First 20 minutes of interactive communication | At least 20 min of provider/staff time | ~$51 |
+| **99458** | Each additional 20 minutes | Add-on to 99457 | ~$41 |
+| **99091** | Collection and interpretation of physiologic data | 30+ minutes of time | ~$56 |
+
+**Documentation Requirements:**
+- Patient consent obtained
+- Initial education provided
+- Readings reviewed regularly
+- Interactive communication documented
+- Time spent tracked
+- Clinical decisions based on data
+
+### Time Tracking
+
+<Card title="Track Your RPM Time" icon="clock">
+  System automatically logs time spent:
+  - Reviewing patient readings
+  - Analyzing trends
+  - Responding to alerts
+  - Communicating with patients
+  - Adjusting care plans
+  
+  Monthly time summary per patient
+  Billing code suggestions based on time
+  Export for billing submission
+</Card>
+
+## Reports & Analytics
+
+### Monitoring Reports
+
+<Tabs>
+  <Tab title="Patient Report">
+    **Individual Patient Summary**
+    
+    Generate comprehensive report:
+    - Reading summary (averages, ranges)
+    - Compliance statistics
+    - Alert history
+    - Interventions made
+    - Outcomes achieved
+    
+    Share with patient or other providers
+  </Tab>
+  
+  <Tab title="Program Report">
+    **Aggregate Program Metrics**
+    
+    Overall program performance:
+    - Total enrolled patients
+    - Average compliance rate
+    - Alert volumes and response times
+    - Outcome measures (readmissions, ED visits)
+    - Cost savings estimates
+    - Quality improvement metrics
+  </Tab>
+  
+  <Tab title="Billing Report">
+    **Reimbursement Summary**
+    
+    Track billable activities:
+    - Patients meeting billing thresholds
+    - Suggested CPT codes
+    - Time documentation
+    - Revenue projections
+    - Missing documentation alerts
+  </Tab>
+</Tabs>
+
+## Best Practices
+
+<Card title="RPM Success Tips" icon="lightbulb">
+  **Optimize Your Monitoring Program:**
+  
+  1. **Select Patients Wisely** - Not everyone benefits from RPM
+  2. **Set Realistic Thresholds** - Too tight = alert fatigue
+  3. **Respond Promptly** - Timely intervention prevents escalation
+  4. **Engage Patients** - Keep them motivated and compliant
+  5. **Review Trends, Not Just Values** - Single readings can be misleading
+  6. **Communicate Proactively** - Don't wait for crisis
+  7. **Document Everything** - For clinical and billing purposes
+  8. **Team-Based Approach** - Nurses, care coordinators, providers all involved
+  9. **Regular Program Review** - Adjust as patient stabilizes
+  10. **Celebrate Success** - Acknowledge patient achievements
+</Card>
+
+## Troubleshooting
+
+### Common Issues
+
+<AccordionGroup>
+  <Accordion title="Device Not Syncing">
+    **No data transmission:**
+    
+    - Check patient's internet/cellular connection
+    - Verify Bluetooth pairing
+    - Restart device and phone/tablet
+    - Check device battery
+    - Re-pair device if needed
+    - Contact device manufacturer support
+  </Accordion>
+  
+  <Accordion title="Inaccurate Readings">
+    **Questionable values:**
+    
+    - Review measurement technique with patient
+    - Ensure proper device positioning
+    - Check for device malfunction
+    - Compare with in-office readings
+    - Replace device if faulty
+    - Re-educate patient on proper use
+  </Accordion>
+  
+  <Accordion title="Alert Fatigue">
+    **Too many alerts:**
+    
+    - Review and adjust thresholds
+    - Consider if patient baseline different than "normal"
+    - Consolidate alerts (daily summary vs. each reading)
+    - Delegate appropriate alerts to nursing staff
+    - Temporarily pause non-critical alerts during titration
+  </Accordion>
+  
+  <Accordion title="Low Patient Compliance">
+    **Patient not taking readings:**
+    
+    - Call to understand barriers
+    - Simplify monitoring schedule
+    - Address technical difficulties
+    - Reinforce importance and benefits
+    - Consider alternative monitoring approach
+    - Engage family/caregiver support
+  </Accordion>
+</AccordionGroup>
+
+## Next Steps
+
+<CardGroup cols={2}>
+  <Card
+    title="Customize Your Settings"
+    icon="gear"
+    href="/customer-onboarding/product-training/settings"
+  >
+    Configure Cuvris to match your preferences
+  </Card>
+  
+  <Card
+    title="Get Support"
+    icon="headset"
+    href="/customer-onboarding/support/contact-support"
+  >
+    Need help? Contact our support team
+  </Card>
+</CardGroup>

@@ -1,0 +1,663 @@
+---
+title: "Referral System"
+description: "Send, receive, and manage patient referrals efficiently"
+---
+
+## Referral System Overview
+
+The Cuvris Referral System streamlines the process of sending patients to specialists and receiving referrals from other providers. It ensures seamless care coordination, tracks referral status, and maintains communication throughout the referral lifecycle.
+
+## Accessing Referrals
+
+Navigate to the Referrals section from the main menu or visit:
+```
+https://app.cuvris.ai/referrals
+```
+
+### Referral Dashboard Views
+
+<Tabs>
+  <Tab title="Incoming Referrals">
+    **Referrals Sent to You**
+    
+    View all patients referred to your practice:
+    - **Pending Review** - New referrals awaiting your review
+    - **Additional Info Needed** - Requires clarification from referring provider
+    - **Scheduled** - Appointment set, awaiting visit
+    - **In Progress** - Currently under your care
+    - **Completed** - Consultation finished, report sent back
+    
+    <Info>
+      Incoming referrals appear in real-time as they're sent by other providers
+    </Info>
+  </Tab>
+  
+  <Tab title="Outgoing Referrals">
+    **Referrals You've Sent**
+    
+    Track referrals you've made to specialists:
+    - **Sent** - Referral transmitted to receiving provider
+    - **Acknowledged** - Specialist confirmed receipt
+    - **Scheduled** - Patient appointment booked
+    - **Completed** - Consultation done, awaiting report
+    - **Report Received** - Specialist feedback received
+    
+    <Tip>
+      Set up notifications to alert you when referral status changes
+    </Tip>
+  </Tab>
+  
+  <Tab title="All Referrals">
+    **Combined View**
+    
+    See both incoming and outgoing in one view:
+    - Filter by direction (incoming/outgoing)
+    - Sort by urgency, date, specialty
+    - Color-coded by status
+    - Quick action buttons
+    - Bulk operations available
+  </Tab>
+</Tabs>
+
+## Sending a Referral
+
+### Create New Referral
+
+<Steps>
+  <Step title="Initiate Referral">
+    Click **+ New Referral** button
+    
+    Or from patient chart:
+    - Open patient record
+    - Click "Refer Patient"
+    - Choose from quick referral templates (if available)
+  </Step>
+  
+  <Step title="Select Patient">
+    If not initiated from patient chart:
+    - Search and select patient by name or ID
+    - Verify patient demographics
+    - Confirm insurance information
+  </Step>
+  
+  <Step title="Choose Specialist">
+    Select receiving provider or practice:
+    
+    **Search Options:**
+    - By specialty (Cardiology, Orthopedics, etc.)
+    - By provider name
+    - By facility
+    - By insurance network
+    - By proximity to patient
+    
+    **View Provider Details:**
+    - Specialties and subspecialties
+    - Accepted insurance
+    - Office locations
+    - Availability
+    - Patient ratings
+  </Step>
+  
+  <Step title="Set Urgency Level">
+    Indicate clinical urgency:
+    
+    - 🔴 **Urgent** (1-3 days) - Acute condition requiring rapid assessment
+    - 🟡 **Expedited** (1-2 weeks) - Serious but not emergent
+    - 🟢 **Routine** (2-4 weeks) - Standard consultation
+    - ⚪ **Flexible** (as available) - Non-urgent, patient can wait
+    
+    <Warning>
+      For true emergencies, direct patient to ED rather than outpatient referral
+    </Warning>
+  </Step>
+  
+  <Step title="Complete Referral Details">
+    **Required Information:**
+    - Reason for referral
+    - Relevant medical history
+    - Current medications
+    - Pertinent test results
+    - Specific questions for consultant
+    
+    **Optional Attachments:**
+    - Lab results
+    - Imaging reports
+    - Previous consult notes
+    - EKG or other tracings
+    - Pathology reports
+    
+    <Tip>
+      Use the Smart Summary feature to auto-populate relevant history from patient chart
+    </Tip>
+  </Step>
+  
+  <Step title="Review and Send">
+    Final review before sending:
+    - Verify patient information
+    - Confirm receiving provider
+    - Check insurance eligibility
+    - Review clinical details
+    - Add any final notes
+    
+    Click **Send Referral**
+    
+    Automatic actions:
+    - Referral sent to specialist
+    - Patient notification generated
+    - Copy added to patient chart
+    - Tracking number assigned
+  </Step>
+</Steps>
+
+### Referral Templates
+
+Save time with pre-configured templates:
+
+<AccordionGroup>
+  <Accordion title="Specialty-Specific Templates">
+    **Common Referral Types**
+    
+    - Cardiology consult (chest pain, heart failure, etc.)
+    - Orthopedic evaluation (joint pain, fracture follow-up)
+    - Dermatology (rash, lesion, skin cancer screening)
+    - GI consult (abdominal pain, endoscopy)
+    - Mental health referral
+    
+    Each template includes:
+    - Standard clinical information fields
+    - Specialty-specific questions
+    - Common attachment types
+    - Typical urgency defaults
+  </Accordion>
+  
+  <Accordion title="Create Custom Templates">
+    Build your own referral templates:
+    
+    1. Navigate to **Settings → Referrals → Templates**
+    2. Click **Create New Template**
+    3. Name your template
+    4. Configure default fields and values
+    5. Set required vs. optional fields
+    6. Save and make available to team (optional)
+    
+    Custom templates appear in "Quick Referral" menu
+  </Accordion>
+</AccordionGroup>
+
+## Receiving Referrals
+
+### Processing Incoming Referrals
+
+<Tabs>
+  <Tab title="Review New Referral">
+    **When New Referral Arrives:**
+    
+    You receive notification via:
+    - In-app alert
+    - Email notification
+    - SMS (if configured)
+    
+    <Steps>
+      <Step title="Open Referral">
+        Click on referral from dashboard or notification
+      </Step>
+      
+      <Step title="Review Information">
+        Assess completeness:
+        - Patient demographics
+        - Insurance verification
+        - Clinical history
+        - Reason for referral
+        - Attached documents
+      </Step>
+      
+      <Step title="Determine Action">
+        Choose response:
+        - **Accept** - Will see patient
+        - **Request More Info** - Need additional details
+        - **Decline** - Not appropriate for your practice
+        - **Redirect** - Better served by different provider
+      </Step>
+    </Steps>
+  </Tab>
+  
+  <Tab title="Accept Referral">
+    **To Accept and Schedule:**
+    
+    <Steps>
+      <Step title="Click Accept">
+        Acknowledges receipt and commits to seeing patient
+      </Step>
+      
+      <Step title="Verify Insurance">
+        System checks:
+        - Active coverage
+        - Authorization requirements
+        - Copay/coinsurance amounts
+        - Network status
+      </Step>
+      
+      <Step title="Schedule Appointment">
+        Options:
+        - **Schedule Now** - Book appointment directly
+        - **Send to Scheduler** - Route to scheduling team
+        - **Contact Patient** - Patient to call for scheduling
+        
+        Set expected timeframe based on urgency
+      </Step>
+      
+      <Step title="Send Acknowledgment">
+        Automated response to referring provider:
+        - Referral accepted
+        - Expected appointment timeframe
+        - Contact information
+        - Any additional instructions
+      </Step>
+    </Steps>
+  </Tab>
+  
+  <Tab title="Request Information">
+    **If Details Missing or Unclear:**
+    
+    1. Click **Request Additional Information**
+    2. Specify what's needed:
+       - More detailed history
+       - Specific test results
+       - Clarification on goals of consult
+       - Insurance authorization
+    3. System sends request to referring provider
+    4. You receive notification when information provided
+    5. Resume review process
+    
+    <Info>
+      Referral stays in "Pending - Info Requested" status until resolved
+    </Info>
+  </Tab>
+  
+  <Tab title="Decline or Redirect">
+    **When Referral Not Appropriate:**
+    
+    **Decline Reasons:**
+    - Outside scope of practice
+    - Not accepting new patients
+    - Insurance not accepted
+    - Geographic limitations
+    - Duplicate referral
+    
+    **Process:**
+    1. Select **Decline Referral**
+    2. Choose reason from dropdown
+    3. Optionally suggest alternative provider
+    4. Add explanation note
+    5. System notifies referring provider
+    
+    **Redirect Option:**
+    - Suggest better-suited specialist
+    - Include contact information
+    - Explain reasoning
+    - Original referrer can re-send to suggested provider
+  </Tab>
+</Tabs>
+
+## Managing Referral Workflow
+
+### Referral Status Tracking
+
+<Card title="Referral Lifecycle" icon="arrows-rotate">
+  **Typical Referral Journey:**
+  
+  1. **Sent** - Initial transmission
+  2. **Received** - Delivered to specialist
+  3. **Under Review** - Specialist evaluating
+  4. **Accepted** - Will see patient
+  5. **Scheduled** - Appointment booked
+  6. **Patient Seen** - Consultation completed
+  7. **Report Sent** - Findings communicated back
+  8. **Closed** - Referral complete
+  
+  Status updates automatically as actions occur
+</Card>
+
+### Communication During Referral
+
+<AccordionGroup>
+  <Accordion title="Provider-to-Provider Messaging">
+    **Direct Communication**
+    
+    Message between providers without leaving referral:
+    - Click **Message** button on referral
+    - Type your question or update
+    - Recipient notified immediately
+    - Conversation thread maintained with referral
+    
+    Common uses:
+    - Clarify clinical questions
+    - Update on patient status
+    - Coordinate care plans
+    - Discuss test results
+  </Accordion>
+  
+  <Accordion title="Patient Communication">
+    **Keep Patient Informed**
+    
+    Automatic notifications to patient:
+    - Referral sent to specialist
+    - Appointment scheduled
+    - Reminder before visit
+    - Results available
+    
+    Manual communication:
+    - Explain referral purpose
+    - Provide specialist contact info
+    - Share pre-visit instructions
+    - Follow up on no-shows
+  </Accordion>
+  
+  <Accordion title="Status Updates">
+    **Track Progress**
+    
+    Real-time updates when:
+    - Specialist accepts/declines
+    - Appointment scheduled
+    - Patient seen
+    - Report available
+    - Care completed
+    
+    Configure notification preferences in Settings
+  </Accordion>
+</AccordionGroup>
+
+### Referral Reports & Documentation
+
+<Tabs>
+  <Tab title="Consultation Report">
+    **Specialist Sends Report Back**
+    
+    After seeing patient, specialist provides:
+    - Assessment and findings
+    - Diagnoses
+    - Recommended treatment plan
+    - Test results interpretation
+    - Follow-up recommendations
+    - When to refer back (if needed)
+    
+    Report automatically:
+    - Attached to patient chart
+    - Linked to original referral
+    - Forwarded to referring provider
+    - Flagged for review
+  </Tab>
+  
+  <Tab title="Send Report">
+    **As Receiving Provider:**
+    
+    Complete consultation report:
+    1. Open completed referral
+    2. Click **Create Consultation Report**
+    3. Use template or free text
+    4. Include:
+       - Your assessment
+       - Diagnostic findings
+       - Treatment provided or recommended
+       - Plan for ongoing care
+       - Return to referring provider (if appropriate)
+    5. Attach relevant documents
+    6. Send to referring provider
+    
+    <Tip>
+      Use dictation or templated reports for efficiency
+    </Tip>
+  </Tab>
+</Tabs>
+
+## Referral List Management
+
+### Filters and Search
+
+<CardGroup cols={2}>
+  <Card title="By Status" icon="filter">
+    - All statuses
+    - Pending review
+    - Scheduled
+    - Completed
+    - Awaiting report
+    - Custom status filters
+  </Card>
+  
+  <Card title="By Specialty" icon="stethoscope">
+    - Cardiology
+    - Orthopedics
+    - Neurology
+    - All specialties
+    - Multiple selection
+  </Card>
+  
+  <Card title="By Urgency" icon="exclamation">
+    - Urgent only
+    - Expedited
+    - Routine
+    - Overdue
+    - Due soon
+  </Card>
+  
+  <Card title="By Date" icon="calendar">
+    - Last 7 days
+    - Last 30 days
+    - Last 90 days
+    - Custom date range
+    - Sent vs. Received date
+  </Card>
+</CardGroup>
+
+### Bulk Operations
+
+Manage multiple referrals simultaneously:
+
+<Info>
+  Select multiple referrals using checkboxes, then perform bulk actions
+</Info>
+
+**Available Bulk Actions:**
+- Change priority level
+- Assign to different provider
+- Send reminder to patients
+- Export referral list
+- Print batch summary
+- Update tags or categories
+
+## Referral Analytics
+
+### Performance Metrics
+
+<Tabs>
+  <Tab title="Volume Metrics">
+    **Referral Activity**
+    
+    - Total referrals sent (by time period)
+    - Total referrals received
+    - Referrals by specialty
+    - Top referring providers
+    - Top receiving providers
+    - Referral trends over time
+    
+    Use to understand referral patterns and relationships
+  </Tab>
+  
+  <Tab title="Timing Metrics">
+    **Efficiency Measures**
+    
+    - Average time to accept/decline
+    - Time from referral to appointment
+    - Time from appointment to report
+    - Time to close referral loop
+    - Overdue referrals count
+    
+    Identify bottlenecks and improve turnaround times
+  </Tab>
+  
+  <Tab title="Quality Metrics">
+    **Referral Appropriateness**
+    
+    - Acceptance rate
+    - Decline reasons breakdown
+    - Information request frequency
+    - Report completion rate
+    - Patient satisfaction with referral process
+    
+    Improve referral quality and coordination
+  </Tab>
+</Tabs>
+
+### Reports
+
+<AccordionGroup>
+  <Accordion title="Referral Summary Report">
+    Comprehensive overview:
+    - Date range selection
+    - Group by specialty, provider, or status
+    - Include volume, timing, and outcomes
+    - Export to PDF or Excel
+    - Schedule automated delivery
+  </Accordion>
+  
+  <Accordion title="Leakage Report">
+    Track referrals outside network:
+    - Out-of-network referrals
+    - Reasons for external referrals
+    - Financial impact
+    - Opportunities to keep care in-network
+  </Accordion>
+  
+  <Accordion title="Network Performance">
+    Evaluate referral partners:
+    - Acceptance rates by provider/practice
+    - Average response times
+    - Report completion rates
+    - Patient feedback
+    - Identify strong partners
+  </Accordion>
+</AccordionGroup>
+
+## Referral Best Practices
+
+<Card title="Optimize Your Referral Process" icon="lightbulb">
+  **Sending Referrals:**
+  
+  1. **Be Specific** - Clear reason and clinical question
+  2. **Provide Context** - Relevant history and test results
+  3. **Set Appropriate Urgency** - Match clinical need
+  4. **Include Attachments** - Labs, imaging, prior notes
+  5. **Follow Up** - Track status and close the loop
+  6. **Patient Education** - Explain why and what to expect
+  
+  **Receiving Referrals:**
+  
+  1. **Timely Response** - Review within 24-48 hours
+  2. **Clear Communication** - Accept, decline, or request info promptly
+  3. **Patient Outreach** - Contact patient quickly for scheduling
+  4. **Complete Reports** - Send thorough consultation notes back
+  5. **Ongoing Collaboration** - Maintain dialogue with referring provider
+  6. **Close the Loop** - Ensure referring provider gets final report
+</Card>
+
+## Integration Features
+
+### Insurance Verification
+
+<Info>
+  Automatic insurance eligibility checks when referral created
+</Info>
+
+**Verified Information:**
+- Active coverage
+- Authorization requirements
+- Specialist coverage
+- Copay/coinsurance
+- Prior authorization status
+
+**Actions if Issue Found:**
+- Alert sender before finalizing referral
+- Suggest in-network alternatives
+- Initiate authorization request
+- Document insurance barriers
+
+### EHR Integration
+
+If connected to external EHR:
+- Auto-import patient demographics
+- Pull recent labs and test results
+- Sync medications and allergies
+- Export referral to external system
+- Receive reports from outside providers
+
+## Troubleshooting
+
+### Common Issues
+
+<AccordionGroup>
+  <Accordion title="Referral Not Received">
+    **Problem:** Specialist says they didn't receive referral
+    
+    **Solutions:**
+    - Check sent referral status (should show "Delivered")
+    - Verify correct provider/practice selected
+    - Confirm recipient's email/fax is correct
+    - Resend referral from referral detail page
+    - Contact specialist's office directly
+    - Check spam/junk folders
+  </Accordion>
+  
+  <Accordion title="Cannot Find Provider">
+    **Problem:** Desired specialist not in referral directory
+    
+    **Solutions:**
+    - Use broader search terms
+    - Search by practice name instead of provider
+    - Check if provider accepts your patient's insurance
+    - Request provider be added to directory (Contact admin)
+    - Use "External Referral" for out-of-network providers
+  </Accordion>
+  
+  <Accordion title="Missing Information">
+    **Problem:** Specialist requests more information
+    
+    **Solutions:**
+    - Check referral for "Info Requested" status
+    - Review what specialist needs
+    - Gather requested information
+    - Reply directly through referral messaging
+    - Update referral with additional details
+    - Resubmit when complete
+  </Accordion>
+  
+  <Accordion title="Overdue Referrals">
+    **Problem:** Referral stuck without progress
+    
+    **Solutions:**
+    - Contact patient to ensure they scheduled
+    - Call specialist office for status update
+    - Resend referral if needed
+    - Consider alternative specialist
+    - Escalate to care coordinator if persistent issues
+  </Accordion>
+</AccordionGroup>
+
+## Next Steps
+
+<CardGroup cols={2}>
+  <Card
+    title="Manage Your Inbox"
+    icon="inbox"
+    href="/customer-onboarding/product-training/inbox"
+  >
+    Learn to handle messages and notifications
+  </Card>
+  
+  <Card
+    title="Explore Visit Notes"
+    icon="file-medical"
+    href="/customer-onboarding/product-training/visit-notes"
+  >
+    Master clinical documentation
+  </Card>
+</CardGroup>
