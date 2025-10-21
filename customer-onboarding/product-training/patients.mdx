@@ -1,0 +1,843 @@
+---
+title: "Patient Management"
+description: "Access and manage comprehensive patient records and information"
+---
+
+## Patient Management Overview
+
+The Patients module is the central repository for all patient information in Cuvris. It provides comprehensive access to demographics, medical history, care plans, test results, medications, and all clinical documentation.
+
+## Accessing Patient Records
+
+### Patient List View
+
+Navigate to **Patients** from the main menu to see your patient list.
+
+<Tabs>
+  <Tab title="My Patients">
+    **Patients Assigned to You**
+    
+    Default view showing:
+    - All patients under your care
+    - Recently accessed patients
+    - Active patients
+    - Patients with upcoming appointments
+    
+    **Quick Info Displayed:**
+    - Patient name and photo
+    - Age, sex, MRN (Medical Record Number)
+    - Primary diagnosis
+    - Last visit date
+    - Next appointment
+    - Alert icons (allergies, active problems)
+  </Tab>
+  
+  <Tab title="Department Patients">
+    **All Patients in Your Department**
+    
+    Broader view for team coordination:
+    - All patients in your department/practice
+    - Filter by assigned provider
+    - See entire panel
+    - Useful for coverage situations
+    
+    <Info>
+      Access depends on your role permissions
+    </Info>
+  </Tab>
+  
+  <Tab title="Search Patients">
+    **Find Any Patient**
+    
+    Global patient search:
+    - Search by name
+    - Medical record number (MRN)
+    - Date of birth
+    - Phone number
+    - Email address
+    
+    Instant results as you type
+  </Tab>
+</Tabs>
+
+### Patient List Features
+
+<CardGroup cols={2}>
+  <Card title="Sort Options" icon="arrow-down-a-z">
+    Sort patient list by:
+    - Name (A-Z or Z-A)
+    - Last visit date
+    - Next appointment
+    - Date added
+    - Age
+    - Risk score (if applicable)
+  </Card>
+  
+  <Card title="Filter Options" icon="filter">
+    Narrow down your list:
+    - By diagnosis or condition
+    - By care program enrollment
+    - By last contact date
+    - By insurance type
+    - By status (active, inactive)
+    - Custom filters
+  </Card>
+  
+  <Card title="List Views" icon="table">
+    Choose display format:
+    - **Compact** - More patients visible
+    - **Comfortable** - Standard spacing
+    - **Detailed** - Extended info shown
+    - **Card View** - Visual patient cards
+  </Card>
+  
+  <Card title="Bulk Actions" icon="list-check">
+    Multi-patient operations:
+    - Export patient list
+    - Send group messages
+    - Schedule batch appointments
+    - Update care team
+    - Apply tags or labels
+  </Card>
+</CardGroup>
+
+## Patient Chart
+
+### Chart Overview
+
+Click any patient to open their comprehensive chart:
+
+<Tabs>
+  <Tab title="Patient Summary">
+    **At-a-Glance Overview**
+    
+    Top of chart shows:
+    - **Demographics:** Name, age, sex, contact info
+    - **Photo:** Patient photo (if uploaded)
+    - **MRN:** Medical record number
+    - **PCP:** Primary care provider
+    - **Insurance:** Coverage information
+    
+    **Critical Alerts:**
+    - 🔴 Allergies (drug, food, environmental)
+    - ⚠️ Active diagnoses
+    - 💊 Current medications
+    - ⏰ Upcoming appointments
+    - 🚨 Special alerts (falls risk, isolation precautions, etc.)
+    
+    <Warning>
+      Always review allergy alerts before prescribing or administering medications
+    </Warning>
+  </Tab>
+  
+  <Tab title="Chart Navigation">
+    **Organized Sections**
+    
+    Left sidebar navigation:
+    - Summary (overview)
+    - Visits (encounter history)
+    - Medical History
+    - Medications
+    - Allergies
+    - Problems
+    - Lab Results
+    - Imaging
+    - Procedures
+    - Care Plans
+    - Documents
+    - Messaging
+    - Billing
+    
+    Click any section to view details
+  </Tab>
+  
+  <Tab title="Timeline View">
+    **Chronological Patient History**
+    
+    Visual timeline showing:
+    - All encounters and visits
+    - Test results over time
+    - Medication changes
+    - Diagnoses added
+    - Procedures performed
+    - Hospital admissions/discharges
+    
+    **Interactive Features:**
+    - Click any event to see details
+    - Filter by event type
+    - Zoom to date ranges
+    - Export timeline
+  </Tab>
+</Tabs>
+
+## Patient Demographics
+
+### Viewing Demographics
+
+<AccordionGroup>
+  <Accordion title="Personal Information">
+    - Full legal name
+    - Preferred name
+    - Date of birth
+    - Sex and gender identity
+    - Race and ethnicity
+    - Preferred language
+    - Marital status
+    - Occupation
+  </Accordion>
+  
+  <Accordion title="Contact Information">
+    - Home address
+    - Mailing address (if different)
+    - Phone numbers (home, mobile, work)
+    - Email address
+    - Preferred contact method
+    - Best time to call
+  </Accordion>
+  
+  <Accordion title="Emergency Contacts">
+    - Emergency contact name
+    - Relationship to patient
+    - Phone numbers
+    - Multiple contacts (prioritized)
+    - Healthcare proxy designation
+  </Accordion>
+  
+  <Accordion title="Insurance Information">
+    - Primary insurance
+    - Secondary insurance (if applicable)
+    - Policy numbers
+    - Group numbers
+    - Subscriber information
+    - Authorization requirements
+    - Coverage verification status
+  </Accordion>
+</AccordionGroup>
+
+### Editing Demographics
+
+<Steps>
+  <Step title="Open Edit Mode">
+    Click **Edit** button in demographics section
+    
+    <Info>
+      Edit permissions vary by role - administrative staff typically handle demographics updates
+    </Info>
+  </Step>
+  
+  <Step title="Update Information">
+    Modify fields as needed:
+    - Click in any field to edit
+    - Required fields marked with *
+    - System validates data (e.g., phone number format)
+  </Step>
+  
+  <Step title="Save Changes">
+    - Click **Save** when done
+    - Changes logged in audit trail
+    - Patient notified of updates (optional)
+  </Step>
+</Steps>
+
+## Medical History
+
+### Problem List
+
+**Active Problems:**
+
+View and manage patient's ongoing conditions:
+
+<Tabs>
+  <Tab title="View Problems">
+    **Current Diagnoses**
+    
+    Each problem shows:
+    - Diagnosis name (ICD-10 coded)
+    - Onset date
+    - Status (active, controlled, resolved)
+    - Severity
+    - Treating provider
+    - Related encounters
+    - Notes
+    
+    Color-coded by priority:
+    - 🔴 Critical/Severe
+    - 🟡 Moderate
+    - 🟢 Mild/Controlled
+  </Tab>
+  
+  <Tab title="Add Problem">
+    **Document New Diagnosis**
+    
+    <Steps>
+      <Step title="Click Add Problem">
+        From problem list section
+      </Step>
+      
+      <Step title="Search Diagnosis">
+        - Type diagnosis name or ICD-10 code
+        - System suggests matches
+        - Select correct diagnosis
+      </Step>
+      
+      <Step title="Add Details">
+        - Onset date
+        - Current status
+        - Severity
+        - Clinical notes
+        - Link to supporting documentation
+      </Step>
+      
+      <Step title="Save">
+        Problem added to patient's active list
+      </Step>
+    </Steps>
+  </Tab>
+  
+  <Tab title="Manage Problems">
+    **Update Problem Status**
+    
+    Actions available:
+    - Mark as resolved (moves to historical)
+    - Update severity or status
+    - Add clinical notes
+    - Link to care plan
+    - Remove if entered in error
+    
+    <Tip>
+      Don't delete problems - mark as resolved or inactive to maintain accurate history
+    </Tip>
+  </Tab>
+</Tabs>
+
+### Medical History Summary
+
+<AccordionGroup>
+  <Accordion title="Past Medical History">
+    - Previous diagnoses (resolved conditions)
+    - Surgical history with dates
+    - Hospitalizations
+    - Significant illnesses
+    - Chronic conditions
+    - Childhood diseases
+  </Accordion>
+  
+  <Accordion title="Family History">
+    - Conditions in blood relatives
+    - Age of onset for familial conditions
+    - Causes of death in family
+    - Genetic risk factors
+    - Hereditary disease screening
+    
+    Organized by:
+    - Parents
+    - Siblings
+    - Children
+    - Grandparents
+    - Extended family
+  </Accordion>
+  
+  <Accordion title="Social History">
+    - Tobacco use (current, former, never)
+    - Alcohol consumption
+    - Substance use
+    - Living situation
+    - Occupation and work environment
+    - Exercise habits
+    - Diet
+    - Social support system
+    - Safety concerns
+  </Accordion>
+  
+  <Accordion title="Review of Systems">
+    - Constitutional symptoms
+    - System-by-system review
+    - Documented during encounters
+    - Historical ROS data
+    - Trending symptoms
+  </Accordion>
+</AccordionGroup>
+
+## Medications
+
+### Medication Management
+
+<Tabs>
+  <Tab title="Current Medications">
+    **Active Medication List**
+    
+    Each medication displays:
+    - Drug name (brand and generic)
+    - Dosage and form
+    - Frequency and route
+    - Indication (what it's for)
+    - Prescribing provider
+    - Start date
+    - Refills remaining
+    - Last filled date
+    - Pharmacy
+    
+    **Quick Actions:**
+    - Refill prescription
+    - Discontinue medication
+    - Modify dosage
+    - Print medication list
+    - Send to pharmacy
+  </Tab>
+  
+  <Tab title="Prescribe New Medication">
+    **E-Prescribing**
+    
+    <Steps>
+      <Step title="Click Prescribe">
+        From medications section or during visit
+      </Step>
+      
+      <Step title="Search Drug">
+        - Type medication name
+        - System suggests matches
+        - View drug information, dosing, interactions
+      </Step>
+      
+      <Step title="Configure Prescription">
+        - Select strength
+        - Choose form (tablet, capsule, liquid, etc.)
+        - Set dosage instructions
+        - Specify quantity
+        - Number of refills
+        - Generic substitution allowed (Y/N)
+      </Step>
+      
+      <Step title="Check Interactions">
+        System automatically checks:
+        - Drug-drug interactions
+        - Drug-allergy conflicts
+        - Duplicate therapy
+        - Dosing appropriateness
+        - Contraindications
+        
+        <Warning>
+          Review and address any alerts before proceeding
+        </Warning>
+      </Step>
+      
+      <Step title="Select Pharmacy">
+        - Patient's preferred pharmacy
+        - Search for alternative pharmacy
+        - Verify pharmacy hours and location
+      </Step>
+      
+      <Step title="Send Prescription">
+        - Review all details
+        - Add provider notes if needed
+        - Sign electronically
+        - Transmit to pharmacy
+        
+        Patient and pharmacy notified
+      </Step>
+    </Steps>
+  </Tab>
+  
+  <Tab title="Medication History">
+    **Historical Medications**
+    
+    View past medications:
+    - Discontinued medications with dates and reasons
+    - Failed medication trials
+    - Medication adherence patterns
+    - Adverse reactions to past medications
+    
+    Useful for:
+    - Avoiding previously ineffective drugs
+    - Understanding treatment progression
+    - Identifying patterns
+  </Tab>
+  
+  <Tab title="Reconciliation">
+    **Medication Reconciliation**
+    
+    Required at transitions of care:
+    - Compare patient's current meds to new orders
+    - Identify discrepancies
+    - Resolve conflicts
+    - Document reconciliation
+    - Update active medication list
+    
+    Triggered automatically:
+    - Hospital admission/discharge
+    - Specialist consultations
+    - Post-operative visits
+    - Nursing home transfers
+  </Tab>
+</Tabs>
+
+### Medication Adherence
+
+<Card title="Track Medication Compliance" icon="pills">
+  **Monitor Patient Adherence:**
+  
+  - Pharmacy fill history
+  - Patient-reported adherence
+  - Days supply calculations
+  - Refill patterns
+  - Gaps in therapy identified
+  
+  **Intervention Tools:**
+  - Adherence reminders
+  - Pill pack coordination
+  - Barrier assessment
+  - Simplification of regimen
+  - Patient education materials
+</Card>
+
+## Allergies & Adverse Reactions
+
+### Allergy Documentation
+
+<Tabs>
+  <Tab title="View Allergies">
+    **All Documented Allergies**
+    
+    Listed by category:
+    - Drug allergies
+    - Food allergies
+    - Environmental allergies
+    - Other sensitivities
+    
+    Each allergy shows:
+    - Allergen name
+    - Reaction type and severity
+    - Symptoms experienced
+    - Date of reaction
+    - Verified status
+    - Source of information (patient-reported vs. documented)
+  </Tab>
+  
+  <Tab title="Add Allergy">
+    **Document New Allergy**
+    
+    1. Click **Add Allergy**
+    2. Select allergen category (drug, food, environmental)
+    3. Search and select specific allergen
+    4. Describe reaction:
+       - Type (anaphylaxis, rash, GI upset, etc.)
+       - Severity (mild, moderate, severe)
+       - Symptoms
+       - Date of occurrence
+    5. Note source (patient stated, chart review, observed)
+    6. Save
+    
+    <Warning>
+      Drug allergies trigger alerts during prescribing - ensure accuracy
+    </Warning>
+  </Tab>
+  
+  <Tab title="No Known Allergies">
+    **NKDA Documentation**
+    
+    If patient has no known allergies:
+    - Check "No Known Drug Allergies"
+    - Check "No Known Food Allergies"
+    - Document date verified
+    - Update regularly
+    
+    <Info>
+      Absence of documented allergies doesn't prevent allergy screening at each encounter
+    </Info>
+  </Tab>
+</Tabs>
+
+## Lab Results & Imaging
+
+### Viewing Test Results
+
+<Tabs>
+  <Tab title="Lab Results">
+    **Laboratory Tests**
+    
+    View all lab results:
+    - Most recent results prominently displayed
+    - Abnormal values flagged (H/L/Critical)
+    - Reference ranges shown
+    - Trending over time
+    - Graphical visualization
+    
+    **Actions:**
+    - Acknowledge and sign off on results
+    - Add provider interpretation
+    - Send results to patient via portal
+    - Order follow-up tests
+    - Print or export
+  </Tab>
+  
+  <Tab title="Imaging Results">
+    **Radiology & Imaging**
+    
+    Access imaging studies:
+    - Study type (X-ray, CT, MRI, etc.)
+    - Date performed
+    - Radiologist report
+    - Key findings highlighted
+    - Comparison to prior studies
+    - Images viewable (DICOM viewer)
+    
+    **DICOM Viewer Features:**
+    - Zoom, pan, rotate images
+    - Adjust brightness/contrast
+    - Measure distances
+    - Annotate images
+    - Compare side-by-side
+  </Tab>
+  
+  <Tab title="Results Timeline">
+    **Longitudinal View**
+    
+    Track results over time:
+    - Filter by test type
+    - See trends (improving, stable, worsening)
+    - Graph view for numerical results
+    - Identify patterns
+    - Export data for analysis
+    
+    Especially useful for:
+    - HbA1c in diabetics
+    - Creatinine in renal patients
+    - Lipid panels
+    - Tumor markers
+  </Tab>
+</Tabs>
+
+### Ordering Tests
+
+<Steps>
+  <Step title="Click Order Labs/Imaging">
+    From patient chart or during encounter
+  </Step>
+  
+  <Step title="Select Tests">
+    - Search for individual tests
+    - Choose from order sets or panels
+    - Add to order list
+  </Step>
+  
+  <Step title="Provide Clinical Information">
+    - Indication/diagnosis for test
+    - Relevant history
+    - Specific questions for lab/radiologist
+    - Urgency (routine, STAT)
+  </Step>
+  
+  <Step title="Select Facility">
+    - Choose lab location
+    - Select imaging center
+    - Consider patient proximity and insurance
+  </Step>
+  
+  <Step title="Review and Sign">
+    - Verify all tests and details
+    - Electronically sign order
+    - Order transmitted to lab/imaging center
+    - Patient notification sent with instructions
+  </Step>
+</Steps>
+
+## Visit History
+
+### Encounter Documentation
+
+View all patient visits and encounters:
+
+<Card title="Encounter List" icon="calendar-days">
+  **All Patient Visits**
+  
+  - Date and time of encounter
+  - Visit type (office visit, telehealth, phone, etc.)
+  - Provider seen
+  - Chief complaint
+  - Diagnoses
+  - Procedures performed
+  - Status (in progress, signed, amended)
+  
+  Click any encounter to view complete documentation
+</Card>
+
+### Encounter Details
+
+Opening an encounter shows:
+- Complete visit note (H&P, ROS, Assessment, Plan)
+- Orders placed during visit
+- Prescriptions written
+- Patient instructions given
+- Follow-up plan
+- Billing codes
+- Time spent
+
+## Care Plans
+
+### Managing Care Plans
+
+<Tabs>
+  <Tab title="View Care Plans">
+    **Active Treatment Plans**
+    
+    See all current care plans:
+    - Chronic disease management plans
+    - Post-operative care plans
+    - Preventive care schedules
+    - Condition-specific protocols
+    
+    Each plan shows:
+    - Condition being managed
+    - Goals of care
+    - Interventions and treatments
+    - Monitoring schedule
+    - Patient responsibilities
+    - Provider responsibilities
+    - Target outcomes
+  </Tab>
+  
+  <Tab title="Create Care Plan">
+    **New Care Plan**
+    
+    1. Select condition or goal
+    2. Choose from templates or create custom
+    3. Define specific goals (SMART goals)
+    4. List interventions:
+       - Medications
+       - Lifestyle modifications
+       - Monitoring parameters
+       - Follow-up schedule
+    5. Assign responsibilities (patient vs. provider)
+    6. Set review date
+    7. Share with patient via portal
+  </Tab>
+  
+  <Tab title="Track Progress">
+    **Monitor Care Plan Adherence**
+    
+    - Check off completed interventions
+    - Document barriers to adherence
+    - Update goals as achieved
+    - Modify plan as needed
+    - Generate progress reports
+    - Identify areas needing support
+  </Tab>
+</Tabs>
+
+## Patient Communication
+
+### Messaging Patients
+
+<AccordionGroup>
+  <Accordion title="Send Secure Message">
+    Communicate securely with patients:
+    - Click **Message Patient** from chart
+    - Type message content
+    - Attach documents or education materials
+    - Set priority
+    - Send
+    
+    Patient receives notification via patient portal
+    Conversation thread maintained
+  </Accordion>
+  
+  <Accordion title="Educational Materials">
+    Share resources:
+    - Search patient education library
+    - Filter by condition or topic
+    - Preview materials
+    - Send to patient portal
+    - Track whether patient viewed
+    
+    Materials available in multiple languages
+  </Accordion>
+  
+  <Accordion title="Appointment Reminders">
+    Automated and manual reminders:
+    - System sends automatic reminders (48hr, 24hr)
+    - Send manual reminder if needed
+    - Include pre-visit instructions
+    - Request pre-visit forms completion
+  </Accordion>
+</AccordionGroup>
+
+## Patient Documents
+
+### Document Management
+
+<Tabs>
+  <Tab title="Uploaded Documents">
+    **Patient-Provided Documents**
+    
+    - Insurance cards
+    - ID documents
+    - Completed forms
+    - Outside records
+    - Advance directives
+    - Consent forms
+    
+    Upload or scan documents directly to chart
+  </Tab>
+  
+  <Tab title="Generated Documents">
+    **System-Generated Documents**
+    
+    - Visit summaries
+    - Prescription printouts
+    - Lab requisitions
+    - Referral letters
+    - Discharge summaries
+    - Care plan documents
+    
+    Print, download, or fax documents
+  </Tab>
+  
+  <Tab title="External Records">
+    **Records from Other Facilities**
+    
+    - Transfer summaries
+    - Specialist consultation notes
+    - Hospital discharge summaries
+    - Emergency department reports
+    - Imaging CDs
+    
+    Import and integrate into patient chart
+  </Tab>
+</Tabs>
+
+## Best Practices
+
+<Card title="Patient Chart Management Tips" icon="lightbulb">
+  **Optimize Your Workflow:**
+  
+  1. **Review Before Visit** - Familiarize yourself with chart prior to seeing patient
+  2. **Keep Information Current** - Update medications, allergies, problems at each visit
+  3. **Document Thoroughly** - Complete notes aid in continuity of care
+  4. **Utilize Templates** - Standardize documentation for efficiency
+  5. **Reconcile Regularly** - Especially medications at transitions of care
+  6. **Engage Patients** - Share care plans and test results via portal
+  7. **Coordinate Care** - Use messaging to communicate with care team
+  8. **Review Test Results Promptly** - Don't let results sit unreviewed
+  9. **Maintain Privacy** - Only access charts for legitimate care purposes
+  10. **Regular Audits** - Periodically review your patients for preventive care gaps
+</Card>
+
+## Next Steps
+
+<CardGroup cols={2}>
+  <Card
+    title="Master Visit Notes"
+    icon="file-medical"
+    href="/customer-onboarding/product-training/visit-notes"
+  >
+    Learn efficient clinical documentation
+  </Card>
+  
+  <Card
+    title="Explore Monitoring"
+    icon="heart-pulse"
+    href="/customer-onboarding/product-training/monitoring"
+  >
+    Understand remote patient monitoring
+  </Card>
+</CardGroup>

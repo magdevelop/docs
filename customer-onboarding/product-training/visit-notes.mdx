@@ -1,0 +1,811 @@
+---
+title: "Visit Notes & Documentation"
+description: "Create comprehensive and efficient clinical documentation"
+---
+
+## Visit Notes Overview
+
+The Visit Notes module in Cuvris enables you to document patient encounters efficiently while ensuring comprehensive, accurate, and compliant clinical records. It supports various documentation methods and includes smart features to save time and improve quality.
+
+## Creating a Visit Note
+
+### Starting a New Note
+
+<Tabs>
+  <Tab title="From Patient Chart">
+    **Within Patient Record:**
+    
+    1. Open the patient's chart
+    2. Navigate to **Visits** section
+    3. Click **+ New Visit Note**
+    4. Select visit type from dropdown
+    5. Note opens in editor
+    
+    Patient context automatically loaded
+  </Tab>
+  
+  <Tab title="From Schedule">
+    **From Appointment:**
+    
+    1. View your daily schedule
+    2. Click on patient appointment
+    3. Select **Start Visit Note**
+    4. Visit note created and linked to appointment
+    5. Appointment details pre-populated
+    
+    <Tip>
+      Starting from schedule automatically captures visit time and reason
+    </Tip>
+  </Tab>
+  
+  <Tab title="Quick Start">
+    **From Anywhere:**
+    
+    Use quick action menu:
+    - Press `Cmd/Ctrl + N`
+    - Click **⚡ Quick Actions**
+    - Select **New Visit Note**
+    - Choose patient
+    - Select visit type
+    - Begin documentation
+  </Tab>
+</Tabs>
+
+### Visit Types
+
+<AccordionGroup>
+  <Accordion title="Office Visit">
+    **In-Person Appointment**
+    
+    Template includes:
+    - Chief complaint
+    - History of present illness (HPI)
+    - Review of systems (ROS)
+    - Physical examination
+    - Assessment and plan
+    - Time-based or medical decision making coding
+  </Accordion>
+  
+  <Accordion title="Telehealth Visit">
+    **Virtual Appointment**
+    
+    Similar to office visit plus:
+    - Virtual visit platform used
+    - Patient location
+    - Technology confirmation
+    - Visual assessment limitations noted
+    - Follow-up plan for in-person if needed
+  </Accordion>
+  
+  <Accordion title="Phone Encounter">
+    **Telephone Communication**
+    
+    Abbreviated format:
+    - Reason for call
+    - Patient report
+    - Advice given
+    - Plan
+    - Time spent
+    - Follow-up instructions
+  </Accordion>
+  
+  <Accordion title="Procedure Note">
+    **Procedure Documentation**
+    
+    Specialized template:
+    - Procedure name and indication
+    - Pre-procedure assessment
+    - Consent obtained
+    - Procedure details (technique, findings)
+    - Specimens collected
+    - Post-procedure assessment
+    - Complications (if any)
+    - Patient instructions
+  </Accordion>
+  
+  <Accordion title="Hospital/ED Note">
+    **Inpatient Documentation**
+    
+    Formats available:
+    - Admission H&P
+    - Progress note
+    - Discharge summary
+    - Consultation note
+    - Emergency department note
+  </Accordion>
+  
+  <Accordion title="Other Encounters">
+    **Additional Note Types**
+    
+    - Annual wellness visit
+    - Preventive visit
+    - Follow-up visit
+    - Urgent care visit
+    - Pre-operative clearance
+    - Medication management
+    - Care coordination
+  </Accordion>
+</AccordionGroup>
+
+## Note Documentation Methods
+
+### Structured Documentation
+
+<Tabs>
+  <Tab title="Template-Based">
+    **Pre-Built Templates**
+    
+    Select from condition-specific templates:
+    - **Specialty Templates:** Cardiology, Orthopedics, Dermatology, etc.
+    - **Visit-Specific:** Annual physical, follow-up, acute illness
+    - **Condition-Specific:** Diabetes, Hypertension, COPD, etc.
+    
+    **Template Features:**
+    - Pre-populated relevant fields
+    - Smart pick lists
+    - Conditional logic (fields appear based on selections)
+    - Required elements highlighted
+    - Customizable sections
+    
+    <Info>
+      Templates ensure comprehensive documentation and billing compliance
+    </Info>
+  </Tab>
+  
+  <Tab title="Free Text Entry">
+    **Narrative Documentation**
+    
+    Type notes in free-form text:
+    - Full flexibility in documentation
+    - Natural language
+    - Paragraph format
+    - Useful for complex cases
+    - Can combine with structured data
+    
+    **Helpful Features:**
+    - Spell check
+    - Medical term auto-complete
+    - Text shortcuts (macros)
+    - Voice-to-text dictation
+  </Tab>
+  
+  <Tab title="Smart Forms">
+    **Intelligent Data Capture**
+    
+    Interactive forms adapt to your inputs:
+    - Check boxes and dropdowns
+    - Radio buttons for single choice
+    - Multi-select for multiple symptoms
+    - Sliding scales for severity
+    - Body diagrams for pain/exam
+    
+    **Benefits:**
+    - Faster data entry
+    - Standardized terminology
+    - Easier data extraction
+    - Improved coding accuracy
+  </Tab>
+  
+  <Tab title="Voice Dictation">
+    **Speech-to-Text**
+    
+    Dictate notes naturally:
+    - Click microphone icon
+    - Speak your note
+    - System transcribes in real-time
+    - Edit text as needed
+    - Voice commands for formatting
+    
+    **Voice Commands:**
+    - "New paragraph"
+    - "Period" / "Comma"
+    - "Delete last sentence"
+    - "Go to [section name]"
+    
+    <Tip>
+      Use voice dictation for narrative sections, structured data for discrete elements
+    </Tip>
+  </Tab>
+</Tabs>
+
+## Note Components
+
+### Chief Complaint
+
+<Card title="Document Reason for Visit" icon="comment-medical">
+  **What Brought Patient In:**
+  
+  - Patient's description in their words (quoted if possible)
+  - Duration of symptoms
+  - What prompted visit now
+  - Brief severity indicator
+  
+  **Examples:**
+  - "Chest pain for 3 days, worsening today"
+  - "Follow-up for diabetes management"
+  - "Annual physical examination"
+  - "Medication refill and BP check"
+</Card>
+
+### History of Present Illness (HPI)
+
+Detailed narrative of current condition:
+
+<AccordionGroup>
+  <Accordion title="HPI Elements">
+    Document the story using HPI elements:
+    
+    - **Location:** Where is the symptom?
+    - **Quality:** What does it feel like?
+    - **Severity:** How bad is it (1-10 scale)?
+    - **Duration:** How long has it been going on?
+    - **Timing:** When does it occur?
+    - **Context:** What were you doing when it started?
+    - **Modifying Factors:** What makes it better or worse?
+    - **Associated Signs/Symptoms:** What else is happening?
+    
+    <Info>
+      Document 4+ elements for billing purposes (Extended HPI)
+    </Info>
+  </Accordion>
+  
+  <Accordion title="Smart HPI Builder">
+    Use structured HPI tool:
+    1. Select symptom from dropdown
+    2. Answer guided questions
+    3. System generates narrative HPI
+    4. Edit and customize as needed
+    5. Ensures all elements documented
+    
+    Saves time while maintaining completeness
+  </Accordion>
+</AccordionGroup>
+
+### Review of Systems (ROS)
+
+<Tabs>
+  <Tab title="Quick ROS">
+    **Rapid System Review**
+    
+    Click checkboxes for each system:
+    - ✅ Normal/Negative
+    - ⚠️ Positive findings (requires documentation)
+    - — Not reviewed
+    
+    **Systems:**
+    - Constitutional
+    - Eyes, Ears, Nose, Throat
+    - Cardiovascular
+    - Respiratory
+    - Gastrointestinal
+    - Genitourinary
+    - Musculoskeletal
+    - Skin/Breast
+    - Neurological
+    - Psychiatric
+    - Endocrine
+    - Hematologic/Lymphatic
+    - Allergic/Immunologic
+  </Tab>
+  
+  <Tab title="Detailed ROS">
+    **Expanded Documentation**
+    
+    For positive findings:
+    - Select system
+    - Choose specific symptoms
+    - Add details (onset, severity, etc.)
+    - Link to HPI if related to chief complaint
+    
+    For comprehensive visit:
+    - Document all 14 systems
+    - Note pertinent positives and negatives
+    - Supports higher-level billing
+  </Tab>
+  
+  <Tab title="Smart Copy">
+    **Import Previous ROS**
+    
+    - Pull ROS from recent visit
+    - Review and update changes
+    - Add "since last visit" context
+    - More efficient than re-documenting
+    
+    <Warning>
+      Always review imported data - don't blindly copy forward
+    </Warning>
+  </Tab>
+</Tabs>
+
+### Physical Examination
+
+<Tabs>
+  <Tab title="Structured Exam">
+    **Organ System Examination**
+    
+    Document exam by body system:
+    - **Constitutional:** Vitals, general appearance
+    - **Eyes:** Vision, PERRLA, conjunctiva, etc.
+    - **ENT:** Ears, nose, throat, mouth
+    - **Neck:** Thyroid, lymph nodes, carotids
+    - **Respiratory:** Breath sounds, effort, chest wall
+    - **Cardiovascular:** Heart sounds, rhythm, pulses, edema
+    - **Abdomen:** Bowel sounds, tenderness, organomegaly
+    - **Musculoskeletal:** ROM, strength, stability
+    - **Skin:** Color, lesions, rashes, wounds
+    - **Neurological:** Mental status, cranial nerves, reflexes, sensation
+    - **Psychiatric:** Mood, affect, judgment
+    
+    For each system:
+    - Select normal findings (click checkboxes)
+    - Document abnormal findings (free text)
+    - Use anatomical diagrams for precise documentation
+  </Tab>
+  
+  <Tab title="Body Diagrams">
+    **Visual Documentation**
+    
+    Interactive body maps:
+    - Click on body region to annotate
+    - Mark areas of pain, rash, wounds
+    - Size and measure lesions
+    - Indicate surgical sites
+    - Document injuries
+    
+    Especially useful for:
+    - Dermatology (skin lesions)
+    - Orthopedics (pain locations)
+    - Wound care (wound mapping)
+    - Neurology (sensory deficits)
+  </Tab>
+  
+  <Tab title="Vitals Integration">
+    **Automatic Vital Signs**
+    
+    Vitals from connected devices or manual entry:
+    - Blood pressure
+    - Heart rate
+    - Respiratory rate
+    - Temperature
+    - Oxygen saturation
+    - Height/Weight (calculates BMI)
+    - Pain score
+    
+    Auto-populated into note
+    Flagged if out of normal range
+  </Tab>
+</Tabs>
+
+### Assessment & Plan
+
+<Tabs>
+  <Tab title="Problem-Oriented">
+    **Assess Each Problem**
+    
+    For each diagnosis or concern:
+    
+    **Assessment:**
+    - Problem name (ICD-10 searchable)
+    - Current status (improving, stable, worsening, new)
+    - Clinical reasoning/interpretation
+    
+    **Plan:**
+    - Diagnostic tests ordered
+    - Medications prescribed/adjusted
+    - Referrals made
+    - Patient education provided
+    - Follow-up plan
+    - Goals of care
+    
+    <Tip>
+      Number each problem for organization (e.g., 1. Diabetes, 2. Hypertension)
+    </Tip>
+  </Tab>
+  
+  <Tab title="Assessment Templates">
+    **Condition-Specific Plans**
+    
+    Choose from pre-built assessments:
+    - Common diagnoses auto-suggest typical plans
+    - Customize recommendations as needed
+    - Include evidence-based guidelines
+    - Ensure comprehensive management
+    
+    **Example: Hypertension**
+    - Continue current medication
+    - Check electrolytes and creatinine
+    - Lifestyle counseling documented
+    - Target BP goal stated
+    - Follow-up in 3 months
+  </Tab>
+  
+  <Tab title="Order Integration">
+    **Seamless Ordering**
+    
+    While documenting plan:
+    - Click **Order** next to lab/imaging mention
+    - Prescribe medications directly from plan
+    - Create referrals in-line
+    - All orders linked to note
+    - No need to navigate away
+    
+    Everything documented AND executed in one workflow
+  </Tab>
+</Tabs>
+
+## Note Enhancements
+
+### Smart Features
+
+<CardGroup cols={2}>
+  <Card title="Auto-Complete" icon="wand-magic-sparkles">
+    **Predictive Text**
+    
+    - Medical terms suggested
+    - Common phrases completed
+    - Drug names auto-filled
+    - Diagnosis codes offered
+    - Reduces typing, improves accuracy
+  </Card>
+  
+  <Card title="Macros/Shortcuts" icon="keyboard">
+    **Text Expansion**
+    
+    - Create custom shortcuts
+    - ".bp" → "Blood pressure"
+    - ".nkda" → "No known drug allergies"
+    - Expand to full sentences/paragraphs
+    - Huge time saver
+  </Card>
+  
+  <Card title="Data Import" icon="file-import">
+    **Pull From Chart**
+    
+    - Import recent labs into note
+    - Pull medication list
+    - Include allergy list
+    - Reference prior visit notes
+    - One-click data insertion
+  </Card>
+  
+  <Card title="Smart Suggestions" icon="lightbulb">
+    **AI Assistance**
+    
+    - Suggests relevant diagnoses
+    - Recommends appropriate tests
+    - Flags potential drug interactions
+    - Identifies documentation gaps
+    - Coding optimization tips
+  </Card>
+</CardGroup>
+
+### Templates & Customization
+
+<AccordionGroup>
+  <Accordion title="Use Existing Templates">
+    Access template library:
+    - Browse by specialty
+    - Search by visit type or condition
+    - Preview template before use
+    - Apply to current note
+    - Modify as needed
+    
+    100+ templates available
+  </Accordion>
+  
+  <Accordion title="Create Custom Templates">
+    Build your own documentation templates:
+    
+    1. Start with blank note or existing template
+    2. Add your preferred sections and wording
+    3. Include pick lists and checkboxes
+    4. Set default values
+    5. Save as personal or shared template
+    6. Name descriptively (e.g., "My Diabetes Follow-up")
+    7. Use repeatedly for consistency
+  </Accordion>
+  
+  <Accordion title="Share Templates">
+    Collaborate with colleagues:
+    - Share your templates with team
+    - Access department templates
+    - Organization-wide template library
+    - Version control and updates
+    - Standardizes documentation across practice
+  </Accordion>
+</AccordionGroup>
+
+## Coding & Billing
+
+### Billing Code Selection
+
+<Tabs>
+  <Tab title="E/M Coding">
+    **Evaluation & Management Levels**
+    
+    System suggests appropriate level based on:
+    - **Time-Based:** Total time spent
+    - **MDM-Based:** Medical decision-making complexity
+    
+    **Time Documentation:**
+    - Enter start/end time or total minutes
+    - System calculates level (99202-99215)
+    - Must document how time was spent
+    
+    **MDM Elements:**
+    - Number/complexity of problems
+    - Amount/complexity of data reviewed
+    - Risk of complications or morbidity
+    
+    System calculates and recommends level
+  </Tab>
+  
+  <Tab title="Diagnosis Codes">
+    **ICD-10 Coding**
+    
+    - Search diagnoses by name or code
+    - System suggests based on documentation
+    - Rank by specificity (required)
+    - Link to specific problems in note
+    - Support billing codes
+    
+    <Info>
+      Primary diagnosis should relate to chief complaint
+    </Info>
+  </Tab>
+  
+  <Tab title="Procedure Codes">
+    **CPT Coding**
+    
+    Document and code procedures:
+    - Office procedures
+    - Injections
+    - Minor surgeries
+    - Diagnostic tests performed
+    
+    Each procedure requires:
+    - Indication
+    - Technique/method
+    - Findings
+    - Complications (if any)
+  </Tab>
+  
+  <Tab title="Coding Assistance">
+    **Optimization Tools**
+    
+    - Real-time coding suggestions
+    - Missing documentation alerts
+    - Level justification checker
+    - Compliance verification
+    - Historical coding patterns
+    
+    Helps maximize appropriate reimbursement
+  </Tab>
+</Tabs>
+
+## Note Management
+
+### Saving & Signing
+
+<Tabs>
+  <Tab title="Auto-Save">
+    **Automatic Draft Saving**
+    
+    - Note auto-saves every 30 seconds
+    - Never lose your work
+    - Draft indicator shows unsaved changes
+    - Can access from any device
+    - Version history maintained
+  </Tab>
+  
+  <Tab title="Sign & Lock">
+    **Finalize Documentation**
+    
+    When note is complete:
+    1. Review all sections
+    2. Check for required elements
+    3. Verify billing codes
+    4. Click **Sign Note**
+    5. Electronic signature applied
+    6. Note becomes part of legal medical record
+    7. Locks from editing (without addendum)
+    
+    <Warning>
+      Once signed, major changes require addendum - review carefully before signing
+    </Warning>
+  </Tab>
+  
+  <Tab title="Co-Signature">
+    **Supervision/Attestation**
+    
+    For residents, fellows, NPsigned/PAs:
+    - Complete note as usual
+    - Submit for co-signature
+    - Supervising provider notified
+    - Supervisor reviews and signs
+    - Both signatures on note
+    
+    Tracks pending co-signatures
+  </Tab>
+</Tabs>
+
+### Amendments & Addenda
+
+<AccordionGroup>
+  <Accordion title="Addendum">
+    **Add to Signed Note**
+    
+    To add information after signing:
+    1. Open signed note
+    2. Click **Add Addendum**
+    3. Type additional information
+    4. Clearly marked as addendum with date/time
+    5. Sign addendum
+    6. Becomes permanent part of note
+    
+    Use for:
+    - Late lab results received
+    - Additional patient contact
+    - Clarifications
+    - Missed information
+  </Accordion>
+  
+  <Accordion title="Amendment">
+    **Correct Errors**
+    
+    To fix errors in signed note:
+    1. Click **Amend Note**
+    2. Make corrections
+    3. Original text remains visible (strikethrough)
+    4. New text clearly marked
+    5. Document reason for amendment
+    6. Sign amendment
+    
+    <Info>
+      Never delete original text - amendments must be transparent
+    </Info>
+  </Accordion>
+</AccordionGroup>
+
+### Note Status Tracking
+
+<Card title="Documentation Status" icon="clipboard-check">
+  **Track Note Completion:**
+  
+  - **In Progress** - Actively being documented
+  - **Draft** - Saved but not finished
+  - **Ready for Review** - Complete, awaiting signature
+  - **Pending Co-Sign** - Awaiting supervisor signature
+  - **Signed** - Completed and finalized
+  - **Amended** - Modified after signing
+  
+  Dashboard shows your outstanding notes
+  Reminders for unsigned notes > 24 hours old
+</Card>
+
+## Mobile Documentation
+
+### Mobile App Features
+
+Document on-the-go with mobile app:
+
+<CardGroup cols={2}>
+  <Card title="Quick Notes" icon="mobile">
+    - Simplified mobile interface
+    - Essential fields only
+    - Complete on desktop later
+    - Syncs automatically
+  </Card>
+  
+  <Card title="Voice Dictation" icon="microphone">
+    - Hands-free documentation
+    - Great for driving or walking
+    - Transcribes to text
+    - Edit when convenient
+  </Card>
+  
+  <Card title="Photo Documentation" icon="camera">
+    - Take photos of wounds, rashes, etc.
+    - Auto-attach to patient chart
+    - Annotate images
+    - HIPAA-compliant storage
+  </Card>
+  
+  <Card title="Offline Mode" icon="wifi">
+    - Access recent notes offline
+    - Document without connection
+    - Syncs when back online
+    - Perfect for rural areas
+  </Card>
+</CardGroup>
+
+## Best Practices
+
+<Card title="Efficient Documentation Tips" icon="lightbulb">
+  **Master Your Note Workflow:**
+  
+  1. **Document in Real-Time** - Take notes during encounter, not hours later
+  2. **Use Templates** - Don't reinvent the wheel for common visits
+  3. **Create Macros** - Expand shortcuts for phrases you type repeatedly
+  4. **Voice Dictation** - Faster than typing for narrative sections
+  5. **Import Data** - Pull in labs, meds, allergies rather than retyping
+  6. **Sign Promptly** - Complete notes within 24 hours while fresh
+  7. **Review Before Signing** - Check for accuracy, completeness, billing
+  8. **Standardize Language** - Consistent terminology aids in data extraction
+  9. **Be Specific** - "Small" vs "2mm", "Improved" vs "Pain 8→3/10"
+  10. **Patient-Friendly** - Write knowing patient may read via portal
+</Card>
+
+## Compliance & Quality
+
+### Documentation Requirements
+
+<AccordionGroup>
+  <Accordion title="Medical Necessity">
+    Ensure every note demonstrates:
+    - Why visit was needed
+    - What was done
+    - Medical decision-making
+    - Plan supports diagnosis
+    - Billing level justified
+  </Accordion>
+  
+  <Accordion title="Legibility">
+    Electronic notes are inherently legible, but:
+    - Use proper grammar and spelling
+    - Complete sentences
+    - Avoid unclear abbreviations
+    - Professional language
+  </Accordion>
+  
+  <Accordion title="Timeliness">
+    Complete documentation promptly:
+    - Same-day preferred
+    - Within 24 hours standard
+    - Outstanding notes flagged
+    - Incomplete charts impact quality metrics
+  </Accordion>
+  
+  <Accordion title="Authentication">
+    All notes must be signed:
+    - Electronic signature with timestamp
+    - Identifies provider
+    - Cannot be repudiated
+    - Co-signatures when required
+  </Accordion>
+</AccordionGroup>
+
+### Quality Checks
+
+System performs automatic quality checks:
+
+- Required fields completed
+- Diagnosis supports billing level
+- Medications reconciled
+- Allergies reviewed
+- Preventive care gaps identified
+- Clinical decision support alerts addressed
+
+<Warning>
+  Address quality check warnings before signing note
+</Warning>
+
+## Next Steps
+
+<CardGroup cols={2}>
+  <Card
+    title="Explore Monitoring"
+    icon="heart-pulse"
+    href="/customer-onboarding/product-training/monitoring"
+  >
+    Learn about remote patient monitoring
+  </Card>
+  
+  <Card
+    title="Configure Settings"
+    icon="gear"
+    href="/customer-onboarding/product-training/settings"
+  >
+    Customize your Cuvris experience
+  </Card>
+</CardGroup>

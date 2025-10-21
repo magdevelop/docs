@@ -1,0 +1,346 @@
+---
+title: "Access & Permissions"
+description: "Understand your role-based access and permissions within Cuvris"
+---
+
+## Understanding Access & Permissions
+
+Cuvris uses a role-based access control (RBAC) system to ensure users have appropriate access to patient data and system features while maintaining security and compliance with healthcare regulations.
+
+## User Roles
+
+### Standard Roles
+
+<Tabs>
+  <Tab title="Administrator">
+    **Full System Access**
+    
+    Administrators have complete control over the platform:
+    - User management (create, edit, deactivate users)
+    - Organization settings configuration
+    - Access to all patient records
+    - System-wide reports and analytics
+    - Integration management
+    - Billing and subscription management
+    - Audit log access
+    
+    <Warning>
+      Administrator access should be limited to authorized personnel only.
+    </Warning>
+  </Tab>
+  
+  <Tab title="Clinical Staff">
+    **Patient Care Access**
+    
+    Physicians, nurses, and other clinical staff can:
+    - View assigned patient records
+    - Create and edit visit notes
+    - Order tests and prescriptions
+    - Manage patient referrals
+    - Access inbox messages
+    - View monitoring data
+    - Update patient care plans
+    
+    <Info>
+      Clinical staff typically have access only to patients under their care.
+    </Info>
+  </Tab>
+  
+  <Tab title="Administrative Staff">
+    **Operational Access**
+    
+    Front desk, schedulers, and administrative personnel can:
+    - Manage patient demographics
+    - Schedule appointments
+    - Process referrals (intake)
+    - View limited patient information
+    - Handle inbox communications
+    - Generate operational reports
+    
+    <Note>
+      Administrative staff have restricted access to clinical notes and sensitive medical information.
+    </Note>
+  </Tab>
+  
+  <Tab title="View Only">
+    **Limited Read Access**
+    
+    Reviewers, auditors, and supervisors may have:
+    - Read-only access to patient records
+    - Report generation capabilities
+    - Dashboard viewing
+    - No ability to edit or create records
+    
+    <Info>
+      View-only access is ideal for quality assurance and oversight roles.
+    </Info>
+  </Tab>
+</Tabs>
+
+## Permission Levels
+
+### Feature-Based Permissions
+
+Your access to specific features depends on your role and organizational settings:
+
+| Feature | Admin | Clinical | Administrative | View Only |
+|---------|-------|----------|----------------|-----------|
+| Patient Records (View) | ✅ All | ✅ Assigned | ✅ Limited | ✅ Assigned |
+| Patient Records (Edit) | ✅ | ✅ | ⚠️ Demographics only | ❌ |
+| Visit Notes (Create/Edit) | ✅ | ✅ | ❌ | ❌ |
+| Referrals (Send) | ✅ | ✅ | ✅ | ❌ |
+| Referrals (Receive) | ✅ | ✅ | ✅ | ❌ |
+| Inbox (Messages) | ✅ | ✅ | ✅ | ✅ |
+| Monitoring Dashboard | ✅ | ✅ | ⚠️ Limited | ✅ |
+| Settings (Personal) | ✅ | ✅ | ✅ | ✅ |
+| Settings (Organization) | ✅ | ❌ | ❌ | ❌ |
+| User Management | ✅ | ❌ | ❌ | ❌ |
+| Reports & Analytics | ✅ | ⚠️ Limited | ⚠️ Limited | ✅ |
+
+<Note>
+  ✅ = Full Access | ⚠️ = Partial Access | ❌ = No Access
+</Note>
+
+## HIPAA Compliance & Data Access
+
+### Minimum Necessary Standard
+
+<Info>
+  Cuvris enforces the HIPAA "Minimum Necessary" rule - users can only access patient information necessary for their job functions.
+</Info>
+
+### Automatic Access Controls
+
+The platform automatically restricts access based on:
+
+1. **Patient Assignment** - Access limited to patients under your care
+2. **Department** - Access to patients within your department
+3. **Care Team** - Shared access with designated team members
+4. **Time-Based** - Access may expire after care episode concludes
+
+### Break-the-Glass Access
+
+<Warning>
+  **Emergency Override**: In true emergencies, authorized users can request temporary access to any patient record. All break-the-glass events are logged and audited.
+</Warning>
+
+To request emergency access:
+1. Navigate to the patient record
+2. Click **Request Emergency Access**
+3. Provide justification
+4. Access is granted immediately
+5. Incident is logged for compliance review
+
+## Managing Your Permissions
+
+### View Your Current Permissions
+
+<Steps>
+  <Step title="Access Settings">
+    Navigate to **Settings** → **My Account** → **Permissions**
+  </Step>
+  
+  <Step title="Review Your Role">
+    View your assigned role and associated permissions
+  </Step>
+  
+  <Step title="Check Feature Access">
+    See which features and modules you can access
+  </Step>
+</Steps>
+
+### Request Additional Access
+
+If you need access to features not currently available:
+
+<Accordion title="Request Process">
+  1. Click **Request Additional Access** in Settings
+  2. Select the feature or patient you need access to
+  3. Provide business justification
+  4. Submit to your administrator
+  5. Receive notification when approved/denied
+  6. If approved, new permissions are activated immediately
+</Accordion>
+
+## Department-Based Access
+
+### Understanding Departments
+
+Access is often organized by clinical department:
+
+<CardGroup cols={2}>
+  <Card title="Cardiology" icon="heart-pulse">
+    Access to cardiac patients, specialized monitoring, echo results
+  </Card>
+  <Card title="Emergency" icon="truck-medical">
+    Broad access for emergency care, temporary patient assignment
+  </Card>
+  <Card title="Primary Care" icon="stethoscope">
+    Access to assigned patient panels, preventive care data
+  </Card>
+  <Card title="Specialty Care" icon="hospital">
+    Department-specific tools, consultation workflows
+  </Card>
+</CardGroup>
+
+### Multi-Department Access
+
+If you work across multiple departments:
+- You'll see a department selector in the navigation
+- Switch between departments to access relevant patients
+- Permissions may vary by department
+- Dashboard and filters adjust automatically
+
+## Care Team Permissions
+
+### Shared Patient Access
+
+When you're part of a care team:
+
+<Tabs>
+  <Tab title="Team Members">
+    View all team members assigned to a patient:
+    - Primary physician
+    - Consulting specialists
+    - Nursing staff
+    - Care coordinators
+    - Other team members
+  </Tab>
+  
+  <Tab title="Shared Access">
+    Team members can:
+    - View complete patient record
+    - Add visit notes
+    - Send internal messages
+    - Update care plans
+    - Modify treatment orders
+  </Tab>
+  
+  <Tab title="Notifications">
+    Stay informed about team activities:
+    - New notes added
+    - Care plan updates
+    - Test results available
+    - Team member comments
+  </Tab>
+</Tabs>
+
+## Data Sharing & Consent
+
+### Patient Consent Management
+
+<Info>
+  Some patient data requires explicit consent before access is granted.
+</Info>
+
+**Restricted Data Types:**
+- Substance abuse treatment records
+- Mental health notes
+- HIV/AIDS status
+- Genetic information
+- Reproductive health data
+
+**Accessing Restricted Data:**
+1. Patient consent must be documented
+2. Consent is verified automatically by the system
+3. Access is granted only if consent is on file
+4. Consent can be time-limited or purpose-specific
+
+## Audit & Compliance
+
+### Access Logging
+
+<Warning>
+  All access to patient records is automatically logged and monitored for compliance.
+</Warning>
+
+**What's Logged:**
+- User who accessed the record
+- Date and time of access
+- Actions performed (view, edit, print, export)
+- Patient record accessed
+- Duration of access
+- IP address and device used
+
+### Viewing Your Access History
+
+Review your own access history:
+1. Go to **Settings** → **My Activity**
+2. View timeline of patient record access
+3. Export activity log if needed
+4. Review for accuracy
+
+## Permission Troubleshooting
+
+### Common Access Issues
+
+<AccordionGroup>
+  <Accordion title="Cannot Access Patient Record">
+    **Possible Reasons:**
+    - Patient not assigned to you or your department
+    - Missing patient consent for restricted data
+    - Temporary access has expired
+    - Role doesn't permit this access
+    
+    **Solution:** Contact your department administrator or request access through the system
+  </Accordion>
+  
+  <Accordion title="Cannot Create Visit Notes">
+    **Possible Reasons:**
+    - View-only or administrative role assigned
+    - Patient encounter not opened
+    - Note already signed/locked
+    
+    **Solution:** Verify your role includes clinical documentation privileges
+  </Accordion>
+  
+  <Accordion title="Cannot See Certain Menu Options">
+    **Possible Reasons:**
+    - Feature not enabled for your role
+    - Module not licensed for your organization
+    - Temporary system maintenance
+    
+    **Solution:** Check with your administrator about feature availability
+  </Accordion>
+  
+  <Accordion title="Cannot Modify Settings">
+    **Possible Reasons:**
+    - Attempting to change organization settings without admin rights
+    - System-enforced settings (cannot be changed)
+    
+    **Solution:** Only personal settings can be modified by non-admins
+  </Accordion>
+</AccordionGroup>
+
+## Best Practices
+
+<Card title="Security Best Practices" icon="shield-halved">
+  - Never share your login credentials
+  - Log out when leaving your workstation
+  - Only access records for legitimate care purposes
+  - Report suspicious access attempts
+  - Keep your contact information current for security notifications
+  - Review your access permissions quarterly
+  - Request access removal when changing roles
+</Card>
+
+## Next Steps
+
+<Card
+  title="Complete Initial Configuration"
+  icon="gear"
+  href="/customer-onboarding/getting-started/initial-configuration"
+>
+  Finish setting up your workspace with custom configurations
+</Card>
+
+## Need Help?
+
+<CardGroup cols={2}>
+  <Card title="Request Access" icon="key">
+    Submit an access request through Settings → Permissions
+  </Card>
+  <Card title="Contact Admin" icon="user-shield">
+    Reach out to your organization's system administrator
+  </Card>
+</CardGroup>
